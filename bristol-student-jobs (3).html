@@ -1,0 +1,2075 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bristol Student Jobs — part-time, internships and graduate roles in Bristol</title>
+<meta name="description" content="A job hub for students arriving in Bristol: part-time work, internships, placements and graduate schemes at Bristol-based employers, with visa work-rights guidance.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2316233A'/%3E%3Cpath d='M5 22h22M7 22c2-8 6-12 9-12s7 4 9 12M12 22c.7-3 2-5 4-5s3.3 2 4 5' stroke='%23C2452F' stroke-width='2.2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family/Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F5F2EA; --card:#FFFFFF; --ink:#16233A; --ink-soft:#46536B; --ink-faint:#6E7889;
+  --line:#E2DCCF; --line-strong:#CFC7B5; --red:#C2452F; --red-deep:#9C3523; --red-tint:#F9E9E5;
+  --teal:#1F6F6B; --teal-tint:#E4F1EF; --gold:#9A7420; --gold-tint:#F6ECD6; --green:#2E7D4F; --green-tint:#E6F3EA;
+  --radius:10px; --radius-lg:16px;
+  --shadow:0 1px 2px rgba(22,35,58,.06),0 4px 14px rgba(22,35,58,.05);
+  --font-display:"Bricolage Grotesque","Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --font-body:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-body);font-size:16px;line-height:1.55}
+a{color:var(--red-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+img,svg{display:block}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+h1,h2,h3,h4{font-family:var(--font-display);line-height:1.18;color:var(--ink);margin:0;font-weight:700}
+p{margin:0 0 12px}
+/* ---------- header ---------- */
+.site-header{position:sticky;top:0;z-index:40;background:rgba(245,242,234,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:18px;height:64px}
+.brand{display:flex;align-items:center;gap:11px;font-family:var(--font-display);font-weight:800;font-size:18px;color:var(--ink)}
+.brand:hover{text-decoration:none}
+.brand svg{flex:0 0 auto}
+.brand small{display:block;font-family:var(--font-body);font-weight:500;font-size:11.5px;color:var(--ink-faint);letter-spacing:.04em}
+.nav-links{display:flex;gap:4px;margin-left:auto;align-items:center;flex-wrap:wrap}
+.nav-links a{padding:8px 13px;border-radius:8px;color:var(--ink-soft);font-weight:600;font-size:14.5px}
+.nav-links a:hover{background:#ECE7DB;text-decoration:none}
+.nav-links a.active{background:var(--ink);color:#fff}
+.nav-cta{margin-left:8px}
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;gap:8px;border:1px solid transparent;border-radius:9px;padding:10px 17px;font-weight:600;font-size:14.5px;cursor:pointer;font-family:var(--font-body);transition:background .15s,border-color .15s,color .15s}
+.btn-primary{background:var(--ink);color:#fff}
+.btn-primary:hover{background:#24355A;text-decoration:none}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--red-deep);text-decoration:none}
+.btn-ghost{background:transparent;border-color:var(--line-strong);color:var(--ink)}
+.btn-ghost:hover{background:#ECE7DB;text-decoration:none}
+.btn-ghost.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn-sm{padding:7px 12px;font-size:13.5px}
+.btn[disabled]{opacity:.5;cursor:not-allowed}
+/* ---------- views ---------- */
+.view{display:none;padding:34px 0 60px}
+.view.active{display:block}
+/* ---------- hero ---------- */
+.hero{padding:38px 0 30px;border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:38px;align-items:end}
+.eyebrow{font-size:12.5px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--red-deep);margin-bottom:14px}
+.hero h1{font-size:clamp(32px,4.6vw,52px);letter-spacing:-.01em;margin-bottom:16px}
+.hero p.lead{font-size:17.5px;color:var(--ink-soft);max-width:56ch;margin-bottom:22px}
+.searchbar{display:flex;gap:10px;background:var(--card);border:1px solid var(--line-strong);border-radius:12px;padding:8px;box-shadow:var(--shadow);max-width:640px}
+.searchbar input{flex:1;border:0;background:transparent;font:inherit;padding:8px 12px;color:var(--ink);outline:none;min-width:0}
+.hero-side{background:var(--ink);color:#EAEFF7;border-radius:var(--radius-lg);padding:22px 24px}
+.hero-side h3{color:#fff;font-size:17px;margin-bottom:12px}
+.hero-side ul{list-style:none;margin:0;padding:0}
+.hero-side li{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:14px;color:#D6DDEA}
+.hero-side li:last-child{border-bottom:0}
+.hero-side li svg{flex:0 0 auto;margin-top:2px}
+/* ---------- stats ---------- */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding:26px 0;border-bottom:1px solid var(--line)}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px}
+.stat b{display:block;font-family:var(--font-display);font-size:26px;font-weight:700;color:var(--ink)}
+.stat span{font-size:13px;color:var(--ink-faint)}
+/* ---------- sections ---------- */
+.section{padding:34px 0 8px}
+.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;margin-bottom:18px;flex-wrap:wrap}
+.section-head h2{font-size:25px}
+.section-head p{color:var(--ink-faint);font-size:14px;margin:0}
+/* sector tiles */
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px}
+.tile h3{font-size:16.5px;margin-bottom:6px;display:flex;align-items:center;gap:9px}
+.tile p{font-size:13.5px;color:var(--ink-soft);margin:0 0 10px}
+.tile .meta{font-size:12.5px;color:var(--ink-faint)}
+.tile .icon{width:34px;height:34px;border-radius:9px;background:var(--teal-tint);color:var(--teal);display:grid;place-items:center;flex:0 0 auto}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.step .n{font-family:var(--font-display);font-weight:800;font-size:15px;color:var(--red);margin-bottom:8px}
+.step h3{font-size:16px;margin-bottom:6px}
+.step p{font-size:13.5px;color:var(--ink-soft);margin:0}
+/* latest jobs strip */
+.joblist{display:grid;gap:12px}
+.job-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:15px 18px;display:grid;grid-template-columns:1fr auto;gap:8px 18px;align-items:center}
+.job-card .main{min-width:0}
+.job-card h3{font-size:15.5px;margin-bottom:4px}
+.job-card h3 a{color:var(--ink)}
+.job-card h3 a:hover{color:var(--red-deep)}
+.meta-row{display:flex;flex-wrap:wrap;gap:7px 16px;font-size:13px;color:var(--ink-soft)}
+.meta-row .item{display:inline-flex;align-items:center;gap:6px}
+.badges{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:8px}
+.badge{font-size:11.5px;font-weight:700;letter-spacing:.03em;padding:3px 9px;border-radius:99px}
+.badge.type-part{background:var(--teal-tint);color:var(--teal)}
+.badge.type-intern{background:var(--gold-tint);color:var(--gold)}
+.badge.type-grad{background:var(--red-tint);color:var(--red-deep)}
+.badge.type-entry{background:#E9EDF3;color:#35466B}
+.badge.type-exp{background:#EFECE3;color:var(--ink-soft)}
+.badge.channel{background:#EFECE3;color:var(--ink-soft)}
+.badge.live{background:var(--green-tint);color:var(--green)}
+.badge.sponsor{background:var(--gold-tint);color:var(--gold)}
+.badge.sched{background:var(--teal-tint);color:var(--teal)}
+.job-card .actions{display:flex;flex-direction:column;gap:8px;align-items:stretch}
+.bookmark{background:none;border:1px solid var(--line-strong);border-radius:8px;width:38px;height:34px;display:grid;place-items:center;cursor:pointer;color:var(--ink-faint)}
+.bookmark.saved{color:var(--red);border-color:var(--red);background:var(--red-tint)}
+/* ---------- fit-checker modal ---------- */
+.qz-overlay{position:fixed;inset:0;background:rgba(22,35,58,.55);backdrop-filter:blur(3px);z-index:80;display:none;padding:22px}
+.qz-overlay.open{display:grid;place-items:center}
+.qz-panel{background:var(--paper);border-radius:16px;width:min(680px,100%);max-height:88vh;overflow:auto;box-shadow:0 24px 60px rgba(0,0,0,.32);border:1px solid var(--line)}
+.qz-head{position:sticky;top:0;background:var(--paper);padding:16px 22px;border-bottom:1px solid var(--line);display:flex;gap:14px;align-items:flex-start;z-index:2}
+.qz-head h3{font-size:16.5px;line-height:1.3}
+.qz-head .sub{font-size:12.5px;color:var(--ink-faint);margin-top:3px}
+.qz-close{margin-left:auto;border:1px solid var(--line-strong);background:#fff;border-radius:9px;width:34px;height:34px;cursor:pointer;font-size:16px;color:var(--ink);flex:0 0 auto}
+.qz-steps{display:flex;gap:8px;padding:14px 22px 0;flex-wrap:wrap}
+.qz-step{font-size:12.5px;font-weight:700;padding:5px 12px;border-radius:99px;background:#E9E4D8;color:var(--ink-faint)}
+.qz-step.on{background:var(--ink);color:#fff}
+.qz-step.done{background:var(--green-tint);color:var(--green)}
+.qz-body{padding:16px 22px}
+.qz-foot{padding:12px 22px 20px;display:flex;gap:10px;justify-content:space-between;align-items:center}
+.qz-fieldset{border:0;padding:0;margin:0 0 16px}
+.qz-fieldset legend{font-size:14.5px;font-weight:700;margin-bottom:8px;color:var(--ink)}
+.qz-opt{display:flex;gap:9px;align-items:flex-start;padding:9px 12px;border:1px solid var(--line);border-radius:9px;margin-bottom:7px;background:#fff;cursor:pointer;font-size:14px;color:var(--ink)}
+.qz-opt:hover{border-color:var(--teal)}
+.qz-opt input{margin-top:3px;accent-color:var(--teal)}
+.qz-check{display:flex;gap:10px;align-items:flex-start;padding:9px 12px;border:1px solid var(--line);border-radius:9px;margin-bottom:7px;background:#fff;font-size:14px;cursor:pointer}
+.qz-check input{margin-top:3px;accent-color:var(--teal)}
+.qz-check .mention{font-size:11px;color:var(--teal);font-weight:700;margin-left:6px;white-space:nowrap}
+.qz-note{font-size:12.5px;color:var(--ink-faint);margin:4px 0 14px}
+.qz-q{margin-bottom:16px}
+.qz-q h4{font-size:14px;margin-bottom:8px}
+.qz-explain{font-size:12.5px;color:var(--teal);margin-top:6px}
+.gauge{display:grid;place-items:center;margin:6px 0 12px}
+.qz-bars{margin:12px 0}
+.qz-bar{margin-bottom:10px}
+.qz-bar .lbl{display:flex;justify-content:space-between;font-size:13px;font-weight:600;margin-bottom:4px}
+.qz-bar .track{height:8px;border-radius:99px;background:#E7E1D4;overflow:hidden}
+.qz-bar .fill{height:100%;border-radius:99px;background:var(--teal)}
+.fit-band{padding:14px 16px;border-radius:11px;margin:12px 0;font-weight:600;font-size:14.5px;line-height:1.45}
+.fit-band.good{background:var(--green-tint);color:#1E5536}
+.fit-band.mid{background:var(--gold-tint);color:var(--gold)}
+.fit-band.low{background:var(--red-tint);color:var(--red-deep)}
+.req-list{list-style:none;padding:0;margin:10px 0}
+.req-list li{padding:6px 4px;font-size:13.5px;display:flex;gap:9px}
+.req-list li.yes{color:var(--green)}
+.req-list li.no{color:var(--red-deep)}
+.sug-card{background:#fff;border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.sug-card b{font-size:14px}
+.sug-card p{font-size:13px;color:var(--ink-soft);margin:5px 0 0}
+.qz-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.q-type-tag{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:2px 8px;border-radius:99px;margin-left:8px;vertical-align:middle}
+.q-type-tag.mcq{background:var(--teal-tint);color:var(--teal)}
+.q-type-tag.written{background:var(--gold-tint);color:var(--gold)}
+.q-type-tag.pic{background:#E9EDF3;color:#35466B}
+.qz-group-h{font-size:12.5px;font-weight:700;color:var(--ink-faint);text-transform:uppercase;letter-spacing:.06em;margin:16px 0 10px;border-top:1px solid var(--line);padding-top:12px}
+.qz-group-h:first-child{border-top:0;padding-top:0}
+.qz-write{width:100%;min-height:86px;font:inherit;font-size:14px;border:1px solid var(--line-strong);border-radius:9px;padding:10px 12px;resize:vertical;background:#fff;color:var(--ink)}
+.qz-write:focus{outline:none;border-color:var(--teal)}
+.qz-diagram{background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px;margin:8px 0;display:grid;place-items:center}
+.qz-model{background:var(--green-tint);border:1px solid #C4E2CE;border-radius:9px;padding:10px 12px;font-size:13px;margin:8px 0;color:#1E5536}
+.qz-model b{display:block;margin-bottom:4px}
+.qz-rating{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;align-items:center}
+.qz-rating .rl{font-size:12.5px;color:var(--ink-faint);font-weight:600}
+.qz-rating button{border:1px solid var(--line-strong);background:#fff;border-radius:9px;padding:7px 13px;font:inherit;font-size:13px;font-weight:600;cursor:pointer;color:var(--ink)}
+.qz-rating button.sel{background:var(--ink);color:#fff;border-color:var(--ink)}
+.qz-review-w{font-size:13px;color:var(--ink-soft);background:#fff;border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin-top:6px}
+/* ---------- jobs toolbar ---------- */
+.toolbar{background:var(--card);border:1px solid var(--line);border-radius:var(--radius-lg);padding:14px 16px;margin-bottom:18px;display:grid;gap:12px}
+.toolbar .row1{display:grid;grid-template-columns:1.4fr 1fr auto;gap:12px}
+.toolbar input[type=text],.toolbar select{font:inherit;border:1px solid var(--line-strong);border-radius:9px;padding:9px 12px;background:#fff;color:var(--ink);outline:none;min-width:0}
+.toolbar input:focus,.toolbar select:focus{border-color:var(--teal)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line-strong);background:#fff;border-radius:99px;padding:7px 15px;font-size:13.5px;font-weight:600;color:var(--ink-soft);cursor:pointer}
+.chip.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.resultbar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px;flex-wrap:wrap}
+.resultbar b{font-family:var(--font-display)}
+.empty{background:var(--card);border:1px dashed var(--line-strong);border-radius:var(--radius);padding:34px;text-align:center;color:var(--ink-faint)}
+/* ---------- employers ---------- */
+.emp-group{margin-bottom:26px}
+.emp-group h2{font-size:19px;margin-bottom:12px;padding-bottom:8px;border-bottom:1px solid var(--line-strong)}
+.emp-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}
+.emp-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;display:flex;flex-direction:column;gap:8px}
+.emp-top{display:flex;justify-content:space-between;gap:12px;align-items:start}
+.emp-card h3{font-size:16px}
+.emp-card p{font-size:13.5px;color:var(--ink-soft);margin:0}
+.emp-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:auto;flex-wrap:wrap}
+.emp-foot .size{font-size:12.5px;color:var(--ink-faint)}
+.dot{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;color:var(--green)}
+.dot::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--green)}
+.dot.web{color:var(--ink-faint)}
+.dot.web::before{background:var(--line-strong)}
+.note-box{background:var(--teal-tint);border:1px solid #BFDAD6;border-radius:var(--radius);padding:14px 18px;font-size:14px;color:#184F4C;margin-bottom:22px}
+/* ---------- guide ---------- */
+.guide-layout{display:grid;grid-template-columns:230px 1fr;gap:30px;align-items:start}
+.guide-nav{position:sticky;top:84px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:12px}
+.guide-nav a{display:block;padding:8px 12px;border-radius:8px;font-size:14px;color:var(--ink-soft);font-weight:600}
+.guide-nav a:hover{background:#ECE7DB;text-decoration:none}
+.guide-section{margin-bottom:30px;scroll-margin-top:84px}
+.guide-section h2{font-size:22px;margin-bottom:12px}
+.guide-section h3{font-size:16px;margin:16px 0 8px}
+.guide-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;margin-bottom:13px}
+.rule-table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;font-size:14px}
+.rule-table th,.rule-table td{padding:11px 14px;text-align:left;border-bottom:1px solid var(--line)}
+.rule-table th{background:#EFEBE1;font-weight:700}
+.rule-table tr:last-child td{border-bottom:0}
+.guide-list{margin:8px 0 0;padding-left:20px}
+.guide-list li{margin-bottom:7px;font-size:14.5px;color:var(--ink-soft)}
+.guide-list b{color:var(--ink)}
+.warn{background:var(--red-tint);border:1px solid #EFCFC6;border-radius:var(--radius);padding:14px 18px;font-size:14px;color:#7E2D1F}
+.ok{background:var(--green-tint);border:1px solid #C4E2CE;border-radius:var(--radius);padding:14px 18px;font-size:14px;color:#1E5536}
+/* timeline */
+.timeline{display:grid;gap:0;margin-top:10px}
+.tl-node{display:grid;grid-template-columns:120px 26px 1fr;gap:0 14px;padding-bottom:22px;position:relative}
+.tl-node .when{font-weight:700;font-size:13.5px;color:var(--red-deep);padding-top:2px}
+.tl-node .axis{display:flex;flex-direction:column;align-items:center}
+.tl-node .axis i{width:11px;height:11px;border-radius:50%;background:var(--red);margin-top:4px;z-index:1}
+.tl-node .axis::before{content:"";width:2px;background:var(--line-strong);flex:1}
+.tl-node:last-child .axis::before{display:none}
+.tl-node .what h3{font-size:15.5px;margin-bottom:4px}
+.tl-node .what p{font-size:13.5px;color:var(--ink-soft);margin:0}
+/* sources */
+.sources{font-size:13px;color:var(--ink-faint)}
+.sources li{margin-bottom:5px}
+/* ---------- sync ---------- */
+.sync-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:18px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius-lg);padding:20px 22px;margin-bottom:16px}
+.panel h2{font-size:18px;margin-bottom:12px}
+.feed-row{display:flex;align-items:center;gap:13px;padding:12px 0;border-bottom:1px solid var(--line)}
+.feed-row:last-child{border-bottom:0}
+.feed-row .fbody{flex:1;min-width:0}
+.feed-row .fname{font-weight:700;font-size:14.5px}
+.feed-row .fdesc{font-size:12.5px;color:var(--ink-faint)}
+.status-pill{font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;white-space:nowrap}
+.status-pill.ok{background:var(--green-tint);color:var(--green)}
+.status-pill.err{background:var(--red-tint);color:var(--red-deep)}
+.status-pill.idle{background:#EFECE3;color:var(--ink-faint)}
+.form-grid{display:grid;gap:10px}
+.form-grid label{font-size:13px;font-weight:600;color:var(--ink-soft)}
+.form-grid input,.form-grid select{font:inherit;border:1px solid var(--line-strong);border-radius:9px;padding:9px 12px;min-width:0}
+.log{background:var(--ink);color:#C9D6EA;border-radius:var(--radius);padding:14px 16px;font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:12.5px;white-space:pre-wrap;max-height:230px;overflow:auto}
+/* scheduled (cron) feed setup */
+.sched-row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.sched-row input{flex:1;min-width:260px;font:inherit;border:1px solid var(--line-strong);border-radius:9px;padding:9px 12px}
+.sched-status{font-size:13px;margin-top:10px;color:var(--ink-soft)}
+.sched-status.sched-ok{color:var(--green);font-weight:600}
+.sched-status.sched-err{color:var(--red-deep);font-weight:600}
+.code-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:14px 0 0}
+.code-head .fname{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:12px;color:var(--ink-faint)}
+.code-pre{background:#F4F1EA;border:1px solid var(--line);border-radius:9px;padding:12px 14px;font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:12px;line-height:1.55;overflow:auto;white-space:pre;max-height:360px;margin:0}
+.panel h3.sub{font-size:14px;color:var(--ink-faint);font-weight:600;margin:2px 0 0}
+/* ---------- footer ---------- */
+.site-footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--ink-faint);font-size:13px}
+.site-footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:26px}
+.site-footer h4{font-size:13.5px;color:var(--ink);margin-bottom:10px}
+.site-footer a{color:var(--ink-soft)}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:6px}
+/* ---------- responsive ---------- */
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .tiles,.steps{grid-template-columns:repeat(2,1fr)}
+  .emp-grid{grid-template-columns:1fr}
+  .guide-layout{grid-template-columns:1fr}
+  .guide-nav{position:static}
+  .sync-grid{grid-template-columns:1fr}
+  .toolbar .row1{grid-template-columns:1fr}
+  .nav-links a{padding:7px 10px;font-size:13.5px}
+}
+@media (max-width:560px){
+  .tiles,.steps{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .job-card{grid-template-columns:1fr}
+  .job-card .actions{flex-direction:row}
+  .site-footer .cols{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *{transition:none!important}
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="#home" data-nav="home">
+      <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#16233A"/><path d="M5 22h22M7 22c2-8 6-12 9-12s7 4 9 12M12 22c.7-3 2-5 4-5s3.3 2 4 5" stroke="#C2452F" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>
+      <span>Bristol Student Jobs<small>work hub for students in Bristol</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#home" data-nav="home">Home</a>
+      <a href="#jobs" data-nav="jobs">Jobs</a>
+      <a href="#employers" data-nav="employers">Bristol employers</a>
+      <a href="#guide" data-nav="guide">Student guide</a>
+      <a href="#sync" data-nav="sync">Data sync</a>
+      <a class="btn btn-red btn-sm nav-cta" href="#jobs" data-nav="jobs">Find a job</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+<section class="view active" id="view-home" data-view="home">
+  <div class="hero">
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow">Bristol · part-time, internship, placement, graduate</div>
+        <h1>Your first job in Bristol, sorted before you arrive.</h1>
+        <p class="lead">Live listings from Bristol-based employers' own job boards, a directory of companies hiring in the city, and a plain-English guide to working on a Student visa — all in one place.</p>
+        <div class="searchbar">
+          <input type="text" id="home-search-input" placeholder="Search roles: e.g. internship, customer assistant, engineering" aria-label="Search job listings">
+          <button class="btn btn-red" id="home-search-btn">Search Bristol jobs</button>
+        </div>
+        <p style="font-size:13px;color:var(--ink-faint);margin:12px 0 0">No account needed. Click any listing to apply on the employer's own website.</p>
+      </div>
+      <aside class="hero-side" aria-label="Quick facts before you apply">
+        <h3>Before you apply: three must-knows</h3>
+        <ul>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Degree-level term time: <b>max 20 hours/week</b> (Monday–Sunday). Full-time allowed only in official vacations.</span></li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg><span>You must be an employee on PAYE — <b>self-employment, freelancing and gig work are not allowed</b> on a Student visa.</span></li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v12H7l-3 3z"/></svg><span>Get a <b>right-to-work share code</b> from your UKVI account before your first shift; apply for a National Insurance number once you have a job.</span></li>
+        </ul>
+      </aside>
+    </div>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><b id="stat-employers">—</b><span>Bristol employers in the directory</span></div>
+    <div class="stat"><b id="stat-live">—</b><span>live roles pulled from employer boards</span></div>
+    <div class="stat"><b id="stat-sectors">—</b><span>hiring sectors covered</span></div>
+    <div class="stat"><b id="stat-channels">—</b><span>ready-to-search job channels for students</span></div>
+  </div>
+
+  <div class="section">
+    <div class="section-head"><h2>Bristol's hiring sectors</h2><p>Where students actually find roles, grouped by local industry</p></div>
+    <div class="tiles" id="sector-tiles"></div>
+  </div>
+
+  <div class="section">
+    <div class="section-head"><h2>How listings stay up to date</h2><p>The site reads employers' public job boards directly</p></div>
+    <div class="steps">
+      <div class="step"><div class="n">01</div><h3>Employers post on their own board</h3><p>Bristol companies publish openings on their careers page or applicant-tracking system (for example Greenhouse, used by Graphcore).</p></div>
+      <div class="step"><div class="n">02</div><h3>This hub syncs the public feed</h3><p>On each visit the Data Sync panel pulls the latest public listings, keeps only Bristol-based roles, and sorts them by type: part-time, internship, placement, graduate scheme.</p></div>
+      <div class="step"><div class="n">03</div><h3>You apply on the employer's site</h3><p>Every card links out to the original posting. Companies without a public feed appear in the directory with a direct link to their vacancies page.</p></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <div class="section-head">
+      <h2>Latest live roles in Bristol</h2>
+      <a href="#jobs" data-nav="jobs">View all jobs →</a>
+    </div>
+    <div class="joblist" id="home-latest"><p style="color:var(--ink-faint);font-size:14px">Loading live listings…</p></div>
+  </div>
+
+  <div class="section">
+    <div class="section-head"><h3 style="font-size:20px">New to working in the UK?</h3><p>Three places to start in the Guide</p></div>
+    <div class="tiles">
+      <div class="tile"><h3><span class="icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg></span>Visa work rules</h3><p>The 20-hour rule, what you cannot do, share codes and NI numbers.</p><a href="#guide" data-nav="guide">Read the rules →</a></div>
+      <div class="tile"><h3><span class="icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h5"/></svg></span>Applications that get replies</h3><p>UK-style CV, cover letter, interviews and assessment centres.</p><a href="#guide" data-nav="guide">Application toolkit →</a></div>
+      <div class="tile"><h3><span class="icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>Settling in locally</h3><p>University job shops, Bristol travel, term dates and budget basics.</p><a href="#guide" data-nav="guide">Bristol on the ground →</a></div>
+    </div>
+  </div>
+</section>
+<section class="view" id="view-jobs" data-view="jobs">
+  <div class="section-head" style="margin-top:8px">
+    <h2>Bristol job board</h2>
+    <p>Live roles from employers' public job boards plus direct links to each employer's own vacancies page for student-friendly work</p>
+  </div>
+
+  <div class="toolbar">
+    <div class="row1">
+      <input type="text" id="job-search" placeholder="Search title or company (e.g. internship, customer, engineering)" aria-label="Search listings">
+      <select id="job-sector" aria-label="Filter by sector"><option value="">All sectors</option></select>
+      <button class="btn btn-ghost" id="job-saved-toggle" type="button">Saved roles only</button>
+    </div>
+    <div class="chips" id="job-type-chips" role="group" aria-label="Filter by job type">
+      <button class="chip active" data-type="">All types</button>
+      <button class="chip" data-type="part">Part-time</button>
+      <button class="chip" data-type="intern">Internship</button>
+      <button class="chip" data-type="placement">Placement year</button>
+      <button class="chip" data-type="grad">Graduate scheme</button>
+      <button class="chip" data-type="entry">Entry-level</button>
+    </div>
+    <div class="row1" style="grid-template-columns:1fr auto">
+      <select id="job-sort" aria-label="Sort listings">
+        <option value="new">Newest first</option>
+        <option value="old">Oldest first</option>
+        <option value="title">A–Z by title</option>
+      </select>
+      <span id="sync-note" style="font-size:12.5px;color:var(--ink-faint);align-self:center;text-align:right"></span>
+    </div>
+  </div>
+
+  <div class="resultbar">
+    <b id="job-count">0 roles</b>
+    <span style="font-size:12.5px;color:var(--ink-faint)">Live badge = fetched from an employer's public job board · Scheduled feed badge = nightly cron JSON · Employer website badge = direct link to that company's own vacancies page</span>
+  </div>
+
+  <div class="joblist" id="job-list"></div>
+  <div class="empty" id="job-empty" style="display:none">
+    <p style="font-weight:700;margin-bottom:6px">Nothing matches those filters right now.</p>
+    <p>Try a wider type or remove the search term. You can also open the Bristol employers directory to browse company careers pages directly.</p>
+  </div>
+</section>
+<section class="view" id="view-employers" data-view="employers">
+  <div class="section-head" style="margin-top:8px">
+    <h2>Bristol-based employers directory</h2>
+    <p>Companies with offices or sites in Bristol and the adjacent Filton corridor. Links open each employer's own careers page.</p>
+  </div>
+
+  <div class="note-box">
+    Bristol's aerospace cluster sits at Filton, immediately north of the city (Airbus, Rolls-Royce, GKN Aerospace, Boeing and neighbouring suppliers); many Bristol residents commute there. Public transport from the city centre runs to Filton and Patchway stations. For survival work — restaurants and cafés, shops and supermarkets, warehouses and depots, care roles and cleaning contracts — use the sector groups below. Every link opens that employer's own careers page or official applicant board; no third-party job boards are used. Employers marked <b>live feed</b> publish a public job board that this hub syncs automatically; the rest link straight to their careers website, where new postings appear first.
+  </div>
+
+  <div id="employer-groups"></div>
+
+  <div class="guide-card" style="margin-top:20px">
+    <h3>How to use this directory as a student</h3>
+    <ul class="guide-list">
+      <li><b>Early careers first:</b> look for “students & graduates”, “early careers”, “apprenticeships” or “internships” sections; large Bristol employers advertise structured schemes with fixed annual deadlines (usually autumn for the following year).</li>
+      <li><b>Part-time and vacation work:</b> universities, the NHS, retail and hospitality employers in the city centre, Clifton and Cribbs Causeway recruit rolling intake with no fixed deadline — apply in person or through their vacancies page.</li>
+      <li><b>Visa sponsorship:</b> a Graduate scheme can only sponsor a Skilled Worker visa if the employer is a licensed sponsor and the role meets the salary threshold. The job ad usually states this; never assume sponsorship from a company's size.</li>
+      <li><b>Smaller studios and startups</b> (creative, software, engineering) often post fewer formal schemes but take interns and work-experience students on request — a short, well-addressed message to the careers mailbox works.</li>
+    </ul>
+  </div>
+</section>
+<section class="view" id="view-guide" data-view="guide">
+  <div class="section-head" style="margin-top:8px">
+    <h2>Student employment guide</h2>
+    <p>Work rights, money, applications and Bristol practicalities — checked against official UK sources</p>
+  </div>
+  <div class="guide-layout">
+    <nav class="guide-nav" aria-label="Guide sections">
+      <a href="#g-rules">1. Visa work rules</a>
+      <a href="#g-pay">2. Pay, tax &amp; budget</a>
+      <a href="#g-docs">3. Documents to start work</a>
+      <a href="#g-timeline">4. Timeline: arrival to graduation</a>
+      <a href="#g-application">5. UK applications toolkit</a>
+      <a href="#g-channels">6. Where to find work</a>
+      <a href="#g-bristol">7. Bristol on the ground</a>
+      <a href="#g-certs">8. Certificates & short courses</a>
+    </nav>
+    <div>
+      <div class="guide-section" id="g-rules">
+        <h2>1. Your Student visa work rules</h2>
+        <p>Your eVisa / visa decision letter states your conditions — always read them first. The standard rules for a full-time course at a recognised higher education provider are:</p>
+        <table class="rule-table">
+          <thead><tr><th style="width:42%">Situation</th><th>Work allowed</th></tr></thead>
+          <tbody>
+            <tr><td>Term time — degree level or above (bachelor's, master's, PhD)</td><td>Up to <b>20 hours per week</b>, Monday to Sunday, across all jobs combined</td></tr>
+            <tr><td>Term time — below degree level (foundation, pre-sessional English)</td><td>Up to <b>10 hours per week</b></td></tr>
+            <tr><td>Official vacations (as published by your university)</td><td>Full-time, no weekly cap</td></tr>
+            <tr><td>After your official course end date, until your visa expires</td><td>Full-time work allowed; still no self-employment and no permanent full-time role unless you have applied for the Graduate route or a Skilled Worker visa</td></tr>
+            <tr><td>Assessed course work placement (placement year / industrial placement)</td><td>Runs outside the weekly cap because it is part of your programme; confirm with your university</td></tr>
+          </tbody>
+        </table>
+        <h3>Work you must not do on a Student visa</h3>
+        <div class="warn">
+          Self-employment, freelancing and gig-platform work (delivery, rides, freelance tutoring, paid content creation) are prohibited. You cannot fill a permanent full-time vacancy, work as a professional sportsperson or coach, or work as a paid entertainer. Unpaid roles under a fixed rota or supervision usually count as work and use your hours; genuine charity volunteering (no contract, no pay) does not.
+        </div>
+        <h3>Common pitfalls</h3>
+        <ul class="guide-list">
+          <li><b>No averaging:</b> the 20-hour limit applies to each individual Monday–Sunday week; 30 hours one week and 10 the next is still a breach.</li>
+          <li><b>Multiple jobs add up:</b> 12 hours in a café plus 10 in a shop in one week = 22 hours.</li>
+          <li><b>Vacations must be official:</b> a quiet week in your timetable, or a master's dissertation summer, is not automatically a vacation; use your university's published term dates and ask your international office if unsure.</li>
+          <li><b>Breaches carry consequences:</b> UKVI can curtail your visa and future visa applications can be refused; keep rotas and payslips as a record.</li>
+        </ul>
+      </div>
+
+      <div class="guide-section" id="g-pay">
+        <h2>2. Pay, tax and a realistic budget</h2>
+        <table class="rule-table">
+          <thead><tr><th>Age / item</th><th>2026 position (verify current rates on GOV.UK)</th></tr></thead>
+          <tbody>
+            <tr><td>21 and over — National Living Wage</td><td>£12.71 per hour from 1 April 2026</td></tr>
+            <tr><td>18–20 — National Minimum Wage</td><td>£10.85 per hour from 1 April 2026</td></tr>
+            <tr><td>20 hours/week at £12.71</td><td>About £254 gross per week, roughly £1,050–1,100 a month after small deductions at this earnings level</td></tr>
+            <tr><td>Income tax personal allowance</td><td>No income tax on earnings under the annual personal allowance (£12,570 for 2025/26; check the current year); your employer deducts tax through PAYE</td></tr>
+            <tr><td>National Insurance</td><td>Deducted from wages above the weekly threshold; apply for a National Insurance number, but you can start work before it arrives</td></tr>
+          </tbody>
+        </table>
+        <ul class="guide-list">
+          <li>Term-time student work can help with living costs; it is not designed to fund tuition fees — plan finances before you travel.</li>
+          <li>Most student part-time roles pay at or near the minimum wage; hospitality often adds tips, and university roles (ambassador, library, Unitemps) often pay slightly above it with term-friendly schedules.</li>
+          <li>Check your payslip tax code; students starting mid-year on an emergency code sometimes overpay and can reclaim through your personal HMRC tax account.</li>
+        </ul>
+      </div>
+
+      <div class="guide-section" id="g-docs">
+        <h2>3. Documents you need before your first shift</h2>
+        <div class="guide-card">
+          <h3>Right to work check (the employer must do this)</h3>
+          <ul class="guide-list">
+            <li><b>Share code:</b> generate one from your UKVI online account (prove your right to work service); codes last 90 days and can be reused. Give it with your date of birth.</li>
+            <li><b>Visa conditions:</b> the employer checks your allowed hours; keep your eVisa screenshot and your university's term dates to show when vacation full-time work applies.</li>
+          </ul>
+        </div>
+        <div class="guide-card">
+          <h3>Money admin</h3>
+          <ul class="guide-list">
+            <li><b>National Insurance number:</b> apply free online through GOV.UK after you have an address and a job; processing can take several weeks, but you do not wait for it to start.</li>
+            <li><b>UK bank account:</b> wages are paid by bank transfer; most banks accept enrolled international students with your passport, visa and university enrollment letter.</li>
+            <li><b>HMRC starter checklist:</b> your employer asks for it on day one; answer truthfully (no previous UK P45 for most new arrivals) to avoid emergency tax.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="guide-section" id="g-timeline">
+        <h2>4. Timeline: from arrival to graduation</h2>
+        <div class="timeline">
+          <div class="tl-node"><div class="when">Before travel</div><div class="axis"><i></i></div><div class="what"><h3>Prepare documents and finances</h3><p>Passport, visa/eVisa, CAS letter, accommodation proof, bank statement evidence, receipts for tuition and maintenance. Note the Student visa maintenance amounts for outside-London study; confirm the current figure on GOV.UK.</p></div></div>
+          <div class="tl-node"><div class="when">Week 1–2</div><div class="axis"><i></i></div><div class="what"><h3>Arrive, enrol, set up admin</h3><p>Complete enrolment, open a bank account, register with your university's careers service and job shop (Unitemps at UWE; Bristol Careers Service), generate a share code, apply for your NI number, get a local bus pass.</p></div></div>
+          <div class="tl-node"><div class="when">Term time</div><div class="axis"><i></i></div><div class="what"><h3>Stay inside 20 hours/week</h3><p>Track every shift across every employer in a simple sheet. Prioritise roles with student-friendly rota patterns. Aim for 12–15 hours where possible so studies do not suffer.</p></div></div>
+          <div class="tl-node"><div class="when">Vacations</div><div class="axis"><i></i></div><div class="what"><h3>Use official vacations for full-time work</h3><p>Christmas, Easter and summer (undergraduate) are windows for full-time hospitality, retail and internship work. Confirm the official dates in writing; switch back to the 20-hour cap when term resumes.</p></div></div>
+          <div class="tl-node"><div class="when">Year 2 / placement</div><div class="axis"><i></i></div><div class="what"><h3>Apply for placements and graduate schemes early</h3><p>Structured schemes open months ahead: summer internships around October–January, placement years around November–March, graduate schemes around September–December the year before start. Tailor each application.</p></div></div>
+          <div class="tl-node"><div class="when">After course ends</div><div class="axis"><i></i></div><div class="what"><h3>Post-study window and the Graduate route</h3><p>You can work full-time until your Student visa expires (around four months after the CAS course end date). The Graduate route usually allows two years after a bachelor's or master's and three years after a PhD; check current rules and fees on GOV.UK before relying on it.</p></div></div>
+        </div>
+      </div>
+
+      <div class="guide-section" id="g-application">
+        <h2>5. UK applications toolkit</h2>
+        <div class="guide-card">
+          <h3>CV (résumé)</h3>
+          <ul class="guide-list">
+            <li>Two pages maximum for most students; reverse-chronological; no photo, age or marital date of birth in UK convention.</li>
+            <li>Lead with education and any evidence of skills: university projects, part-time jobs, volunteering, languages, software, lab skills.</li>
+            <li>Use short achievement bullets with numbers where possible; spell-check in UK English.</li>
+          </ul>
+        </div>
+        <div class="guide-card">
+          <h3>Cover letter / application questions</h3>
+          <ul class="guide-list">
+            <li>One page; three parts: why this role, why this employer, what you offer. Reference the employer's actual work (a Bristol aerospace firm, a local charity, a software product).</li>
+            <li>For part-time roles, emphasise availability around your timetable and reliability; for schemes, evidence motivation through a relevant project or module.</li>
+          </ul>
+        </div>
+        <div class="guide-card">
+          <h3>Interviews and assessment centres</h3>
+          <ul class="guide-list">
+            <li>Practise common questions aloud; prepare two or three questions about the team and training.</li>
+            <li>Online interviews: quiet room, neutral background, camera at eye level, test audio beforehand.</li>
+            <li>Assessment centres for graduate schemes mix group exercises, tests and short interviews; employers assess how you collaborate, not only what you say.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="guide-section" id="g-channels">
+        <h2>6. Where to find work in Bristol</h2>
+        <table class="rule-table">
+          <thead><tr><th style="width:38%">Channel</th><th>Best for</th></tr></thead>
+          <tbody>
+            <tr><td>University careers service &amp; job shop (UWE Unitemps, Bristol Careers Service)</td><td>On-campus roles, ambassadors, admin, paid research support; student-tailored hours</td></tr>
+            <tr><td>Students' Union jobs and volunteering</td><td>Bar, shop, student support roles; genuine volunteering that does not count against hours</td></tr>
+            <tr><td>NHS Jobs (Bristol sites)</td><td>Bank healthcare assistant, reception, pharmacy, portering; stable rotas and training</td></tr>
+            <tr><td>Bristol City Council and public bodies</td><td>Summer play schemes, events, libraries, admin; paid and volunteer pathways</td></tr>
+            <tr><td>Restaurants, cafés and bars — employer careers sites (Nando's, Pret, Starbucks, wagamama, Caffè Nero, Greggs, itsu, GAIL's)</td><td>Front-of-house, barista and kitchen shifts; tips; peak evenings and weekends; apply on each company's own vacancies page</td></tr>
+            <tr><td>Shops and supermarkets — employer careers sites (Tesco, Boots, Superdrug, Morrisons, Lidl, Sainsbury's, Primark)</td><td>Checkout, stock and customer service; early, late and weekend shifts; vacation contracts appear before Christmas and summer</td></tr>
+            <tr><td>Warehouses and depots — employer careers sites (DHL, Amazon, Evri, Ocado, Port of Bristol estate)</td><td>Picking, packing and sortation employee shifts; avoid self-employed courier listings on a Student visa; driving roles need a full licence</td></tr>
+            <tr><td>Care, healthcare and cleaning — employer careers sites (NHS Bristol, Bupa, Priory, Mitie, OCS, Serco, ISS)</td><td>Support, portering, housekeeping and cleaning roles; several ask for short certificates (see section 8) and a DBS check where relevant</td></tr>
+            <tr><td>Employers' own early-careers pages (directory)</td><td>Internships, placement years, graduate schemes with structured training</td></tr>
+            <tr><td>City centre, Clifton, Cribbs Causeway, Avonmouth employers</td><td>Retail and hospitality; many take walk-in applications outside peak hours</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="guide-section" id="g-bristol">
+        <h2>7. Bristol on the ground</h2>
+        <ul class="guide-list">
+          <li><b>Getting to Filton:</b> aerospace sites are served by train (Filton Abbey Wood, Patchway) and bus routes from the city centre; factor travel time into applications.</li>
+          <li><b>Term dates rule vacations:</b> save your university's official academic calendar; vacation-only full-time work starts and ends on those dates, not on your personal reading week.</li>
+          <li><b>Local employers to walk in on:</b> cafés and bars Clifton Village and Harbourside, retail at Cribbs Causeway and Cabot Circus, supermarkets across the city; ask for the manager and take a printed CV.</li>
+          <li><b>Network cheaply:</b> graduate fairs at both universities, Bristol Tech events, university society talks, and employer open days listed in the careers service calendar.</li>
+          <li><b>Keep evidence:</b> contract, payslips, shift schedules and your hours log in one folder for future visa applications.</li>
+        </ul>
+        <div class="guide-card sources">
+          <h3>Sources</h3>
+          <ul>
+            <li><a href="https://www.gov.uk/student-visa" target="_blank" rel="noopener">GOV.UK — Student visa conditions and work permissions</a></li>
+            <li><a href="https://www.gov.uk/apply-national-insurance-number" target="_blank" rel="noopener">GOV.UK — Apply for a National Insurance number</a></li>
+            <li><a href="https://www.gov.uk/national-minimum-wage-rates" target="_blank" rel="noopener">GOV.UK — National Minimum Wage and National Living Wage rates</a></li>
+            <li><a href="https://www.gov.uk/graduate-visa" target="_blank" rel="noopener">GOV.UK — Graduate visa (route details and fees)</a></li>
+            <li><a href="https://www.ukcisa.org.uk/" target="_blank" rel="noopener">UKCISA — advice for international students on working during studies</a></li>
+            <li>Bristol employer structure: Bristol City Council economic strategy evidence and ONS Business Register and Employment Survey, as summarised in local employer analysis (2026).</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="guide-section" id="g-certs">
+        <h2>8. Certificates and short courses that help survival jobs</h2>
+        <p>Many student-friendly roles accept no experience, but a short, recognised certificate moves your application to the top and tells the employer you can follow training. Complete them in free time; always use a recognised provider and check the course cost before paying (university unions, colleges and charities often run free or subsidised versions).</p>
+        <table class="rule-table">
+          <thead><tr><th style="width:34%">Certificate / course</th><th style="width:30%">Helps which roles</th><th>What to know before you enrol</th></tr></thead>
+          <tbody>
+            <tr><td>Level 2 Food Hygiene (catering)</td><td>Chef, kitchen, barista, waiting, fast-food teams</td><td>Required by most food-service employers before or at induction; online providers run short versions; keep the certificate PDF for your application</td></tr>
+            <tr><td>Manual Handling / Moving &amp; Handling awareness</td><td>Warehouse, portering, care, cleaning</td><td>Employers often deliver this free on induction; a prior awareness certificate shows safe habits; watch your back and ask for aids</td></tr>
+            <tr><td>Infection Prevention and Control basic module</td><td>NHS bank, care homes, cleaning in clinical areas</td><td>NHS and care providers run free induction modules; a short public-health online awareness course supports applications</td></tr>
+            <tr><td>Safeguarding adults / children awareness (Level 1)</td><td>Care, support work, university student roles, activities schemes</td><td>Free versions are available through local councils and universities; teaches the correct reporting route; never act alone on a concern</td></tr>
+            <tr><td>COSHH / health-and-safety basics (using cleaning chemicals)</td><td>Cleaning, facilities, warehouse</td><td>Covers label symbols, gloves, ventilation and spill response; useful evidence for Mitie, OCS, ISS and Serco applications</td></tr>
+            <tr><td>Basic First Aid / Emergency First Aid at Work</td><td>Any customer-facing or shift role; extra value for events and ambassadors</td><td>Red Cross, St John Ambulance and colleges run short courses; valid certificate typically three years; students sometimes get discounted places</td></tr>
+            <tr><td>Customer Service / Retail Skills (e.g. free online workbooks)</td><td>Shops, supermarkets, hospitality front of house</td><td>Pair the certificate with one real example (volunteering, society shop, market stall); employers weight evidence above paper alone</td></tr>
+            <tr><td>Forklift counterbalance (B1) licence</td><td>Warehouse operators who are 18+</td><td>Paid training through approved providers; not for under-18 students; only invest if you already have a warehouse offer or committed plan</td></tr>
+            <tr><td>DBS / disclosure check (where asked)</td><td>Care, schools, events working with children</td><td>Only processed by the employer or an authorised body; never pay a third party for a "fast DBS"; bring ID documents to the check</td></tr>
+          </tbody>
+        </table>
+        <div class="ok" style="margin-top:12px">
+          <b>Priority order on a Student visa:</b> first secure right-to-work share code and a UK CV; then a free or low-cost food-hygiene or customer-service certificate; only pay for specialist licences (forklift, driving) once the role requires them and you are old enough to hold them.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="view" id="view-sync" data-view="sync">
+  <div class="section-head" style="margin-top:8px">
+    <h2>Data sync — where listings come from</h2>
+    <p>Public employer job boards are read directly; new postings appear here on the next sync</p>
+  </div>
+  <div class="sync-grid">
+    <div>
+      <div class="panel">
+        <h2>Connected employer boards</h2>
+        <div id="feed-list"></div>
+        <h3 style="font-size:14.5px;margin:16px 0 10px">Add a board from a Bristol employer</h3>
+        <div class="form-grid">
+          <label for="f-name">Employer name</label>
+          <input id="f-name" type="text" placeholder="e.g. Example Robotics">
+          <label for="f-kind">Board type</label>
+          <select id="f-kind">
+            <option value="greenhouse">Greenhouse (boards.greenhouse.io/employer)</option>
+            <option value="lever">Lever (jobs.lever.co/employer)</option>
+          </select>
+          <label for="f-key">Board key (the employer slug in their job-board URL)</label>
+          <input id="f-key" type="text" placeholder="e.g. graphcore">
+          <button class="btn btn-primary" id="f-add" type="button">Add connector</button>
+        </div>
+        <p style="font-size:12.5px;color:var(--ink-faint);margin:10px 0 0">Open the employer's careers page; if the job board URL reads boards.greenhouse.io/<b>key</b> or jobs.lever.co/<b>key</b>, that key goes here. Only listings located in Bristol are kept.</p>
+      </div>
+      <div class="panel">
+        <h2>Manual data exchange</h2>
+        <p style="font-size:13.5px;color:var(--ink-soft)">For employers whose site blocks browser requests, export the current list, add postings with any standard tool that produces the same JSON shape, then import it back.</p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin:12px 0">
+          <button class="btn btn-ghost" id="btn-export" type="button">Export listings JSON</button>
+          <label class="btn btn-ghost" style="cursor:pointer">Import listings JSON<input id="file-import" type="file" accept=".json,application/json" style="display:none"></label>
+        </div>
+        <pre style="background:#F4F1EA;border:1px solid var(--line);border-radius:9px;padding:12px;font-size:12px;overflow:auto">{
+  "jobs": [{
+    "title": "Job title",
+    "company": "Employer name",
+    "location": "Bristol",
+    "type": "part | intern | placement | grad | entry",
+    "sector": "one of the sector names (e.g. hospitality, retail, warehouse, care, cleaning, tech)",
+    "posted": "YYYY-MM-DD",
+    "url": "https://...application page",
+    "sponsor": true,
+    "source": "employer website"
+  }]
+}</pre>
+      </div>
+    </div>
+    <div>
+      <div class="panel">
+        <h2>Sync status</h2>
+        <div class="feed-row" style="border-bottom:1px solid var(--line)">
+          <div class="fbody"><div class="fname">Last automatic sync</div><div class="fdesc" id="sync-time">Not run yet on this device</div></div>
+        </div>
+        <div style="display:flex;gap:10px;margin:14px 0;flex-wrap:wrap">
+          <button class="btn btn-red" id="btn-sync" type="button">Sync now</button>
+        </div>
+        <div class="log" id="sync-log">Sync log appears here.</div>
+      </div>
+      <div class="panel">
+        <h2>What "automatic updates" means here</h2>
+        <ul class="guide-list">
+          <li><b>Automatic on visit:</b> whenever this page opens or you press Sync now, it fetches the latest postings from every connected public board, filters Bristol roles, and re-runs the job filters.</li>
+          <li><b>Direct source:</b> listings come from the employer's own public job board, so what you see mirrors what the company posted; apply buttons open the original posting.</li>
+          <li><b>Offline-ready:</b> the last synced listings are saved in this browser (localStorage) and load immediately even without a connection.</li>
+        </ul>
+        <h3 style="font-size:14px;margin:14px 0 8px">Unattended, always-on refresh</h3>
+        <p style="font-size:13.5px;color:var(--ink-soft)">A single HTML file cannot run a background timer on its own. For 24/7 updates use the <b>Scheduled feed setup</b> panel below: a free GitHub Actions cron writes one feeds.json file each night and this page loads it from a fixed URL. The runner calls the same open public APIs used by the Sync now button.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="panel" style="margin-top:18px">
+    <h2>Scheduled feed setup — publish a nightly cron feed</h2>
+    <p style="font-size:13.5px;color:var(--ink-soft);margin-top:-4px">Ready-to-publish next step: a free GitHub Actions job collects Bristol listings every night, writes one <b>feeds.json</b> file, and this page loads it from a fixed URL. Copy the three blocks below into a new repository, connect the URL in step 1, and new roles appear here without manual syncing.</p>
+
+    <h3 style="font-size:15px;margin:18px 0 10px">1 · Connect a published feed (works on this page)</h3>
+    <div class="sched-row">
+      <input id="sched-url" type="url" placeholder="https://raw.githubusercontent.com/you/bristol-jobs-feed/main/feeds.json" aria-label="Scheduled feed JSON URL">
+      <button class="btn btn-primary btn-sm" id="sched-save" type="button">Connect feed</button>
+      <button class="btn btn-ghost btn-sm" id="sched-test" type="button">Test URL</button>
+      <button class="btn btn-ghost btn-sm" id="sched-clear" type="button">Remove feed</button>
+    </div>
+    <div class="sched-status" id="sched-status">No scheduled feed connected. Listings currently come from live board sync and employer-website links.</div>
+    <ul class="guide-list" style="margin-top:10px">
+      <li>Use a <b>raw file URL</b> (raw.githubusercontent.com/…/feeds.json) so the browser can read the JSON from any device; a GitHub Pages link opens in a browser but may block cross-origin fetch.</li>
+      <li>The URL is stored in this browser only. Connected roles appear in the job board with a <b>Scheduled feed</b> badge and refresh whenever you press Sync now or open the page after six hours.</li>
+      <li>No hosting available: run the collector locally, download <b>feeds.json</b>, and use <b>Import listings JSON</b> in the Manual data exchange panel above — both routes use the same file shape.</li>
+    </ul>
+
+    <h3 style="font-size:15px;margin:22px 0 10px">2 · Feed file schema (feeds.json)</h3>
+    <p style="font-size:13.5px;color:var(--ink-soft)">The collector below and any hand-maintained feed must publish this shape. Optional fields use the defaults shown; per role only <b>title</b> and <b>url</b> are required.</p>
+    <div class="code-head"><span class="fname">feeds.example.json</span><button class="btn btn-ghost btn-sm code-copy" data-copy="ex-schema" type="button">Copy</button></div>
+    <pre class="code-pre" id="ex-schema">{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-29T06:00:00Z",
+  "source": "github-actions cron",
+  "jobs": [
+    {
+      "id": "gh-graphcore-12345",
+      "title": "Part-time Software Intern, Bristol",
+      "company": "Graphcore",
+      "location": "Bristol, UK",
+      "type": "part",
+      "sector": "tech",
+      "posted": "2026-11-28",
+      "url": "https://boards.greenhouse.io/graphcore/jobs/12345",
+      "sponsor": false,
+      "source": "greenhouse cron"
+    }
+  ]
+}</pre>
+    <table class="rule-table" style="margin-top:14px">
+      <thead><tr><th style="width:19%">Field</th><th style="width:15%">Required</th><th style="width:34%">Allowed values / format</th><th>Meaning</th></tr></thead>
+      <tbody>
+        <tr><td><code>schemaVersion</code></td><td>Top-level, fixed</td><td><code>1</code></td><td>Schema version this file follows; the importer ignores unknown versions gracefully</td></tr>
+        <tr><td><code>generatedAt</code></td><td>Optional</td><td>ISO 8601 UTC, e.g. <code>2026-11-29T06:00:00Z</code></td><td>When the cron last ran; shown in the sync status line</td></tr>
+        <tr><td><code>source</code></td><td>Optional</td><td>Free text label</td><td>Shown on the Scheduled feed badge, e.g. <code>greenhouse cron</code></td></tr>
+        <tr><td><code>jobs</code></td><td>Required</td><td>Array of role objects</td><td>The listings the board imports; an empty array clears scheduled roles cleanly</td></tr>
+        <tr><td><code>id</code></td><td>Optional</td><td>Unique string</td><td>Stable identifier for saved-role bookmarks; generated as <code>sch-…</code> if missing</td></tr>
+        <tr><td><code>title</code></td><td>Required</td><td>String</td><td>Role title shown on the job card and used for keyword search</td></tr>
+        <tr><td><code>company</code></td><td>Optional</td><td>String</td><td>Employer name; defaults to “Imported employer”</td></tr>
+        <tr><td><code>location</code></td><td>Optional</td><td>String, Bristol area preferred</td><td>Shown under the title; defaults to <code>Bristol</code></td></tr>
+        <tr><td><code>type</code></td><td>Optional</td><td><code>part</code> · <code>intern</code> · <code>placement</code> · <code>grad</code> · <code>entry</code> · <code>experienced</code></td><td>Job-type filter chip; unknown values fall back to keywords in the title</td></tr>
+        <tr><td><code>sector</code></td><td>Optional</td><td><code>hospitality</code> · <code>retail</code> · <code>warehouse</code> · <code>care</code> · <code>cleaning</code> · <code>aerospace</code> · <code>tech</code> · <code>finance</code> · <code>creative</code> · <code>public</code></td><td>Sector filter; defaults to <code>public</code></td></tr>
+        <tr><td><code>posted</code></td><td>Optional</td><td><code>YYYY-MM-DD</code></td><td>Sort date; newest-first ordering on the board</td></tr>
+        <tr><td><code>url</code></td><td>Required</td><td>Full <code>https://…</code> application URL</td><td>Apply button opens this original posting; do not link to aggregator boards</td></tr>
+        <tr><td><code>sponsor</code></td><td>Optional</td><td><code>true</code> / <code>false</code></td><td>Shows the “may sponsor – check advert” warning badge when true</td></tr>
+      </tbody>
+    </table>
+
+    <h3 style="font-size:15px;margin:22px 0 10px">3 · Publish the cron (free GitHub account)</h3>
+    <div class="steps">
+      <div class="step"><div class="n">01</div><h3>Create the repository</h3><p>Make a public GitHub repository such as <b>bristol-jobs-feed</b>. Add the two files below at the exact paths shown in their file headers.</p></div>
+      <div class="step"><div class="n">02</div><h3>Add the workflow</h3><p>Copy the YAML into <b>.github/workflows/feeds.yml</b>. It runs at 06:00 UTC every night and once on demand via Actions → Run workflow.</p></div>
+      <div class="step"><div class="n">03</div><h3>Add the collector</h3><p>Copy the Python into <b>.github/scripts/collect-feed.py</b>. It calls the same Greenhouse / Lever public APIs as Sync now, keeps Bristol roles, and writes <b>feeds.json</b>.</p></div>
+      <div class="step"><div class="n">04</div><h3>Get the raw URL</h3><p>After the first run, open feeds.json on GitHub and click <b>Raw</b>. Copy that raw.githubusercontent.com URL into the box in step 1 and press Connect feed.</p></div>
+      <div class="step"><div class="n">05</div><h3>Add more employers</h3><p>Append a row to <code>COLLECTORS</code> with kind, key, name and sector. Sites that block browser requests (HTTP 403) can be collected by the runner instead and published to the same file.</p></div>
+      <div class="step"><div class="n">06</div><h3>Fallback without hosting</h3><p>Run the script locally (<code>python .github/scripts/collect-feed.py</code>) and import the produced feeds.json with the Import listings JSON button above.</p></div>
+    </div>
+
+    <div class="code-head"><span class="fname">.github/workflows/feeds.yml</span><button class="btn btn-ghost btn-sm code-copy" data-copy="ex-yml" type="button">Copy</button></div>
+    <pre class="code-pre" id="ex-yml">name: Bristol student jobs feed
+
+on:
+  schedule:
+    - cron: "0 6 * * *"        # 06:00 UTC every night
+  workflow_dispatch: {}          # manual Run workflow button
+
+permissions:
+  contents: write                # commit feeds.json back to the repo
+
+jobs:
+  feed:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Collect Bristol listings
+        run: python .github/scripts/collect-feed.py
+      - name: Commit refreshed feeds.json
+        run: |
+          git config user.name "feed-bot"
+          git config user.email "feed-bot@users.noreply.github.com"
+          git add feeds.json
+          git commit -m "Update feeds.json $(date -u +%Y-%m-%dT%H:%M:%SZ)" || echo "No changes to commit"
+          git push</pre>
+
+    <div class="code-head"><span class="fname">.github/scripts/collect-feed.py</span><button class="btn btn-ghost btn-sm code-copy" data-copy="ex-py" type="button">Copy</button></div>
+    <pre class="code-pre" id="ex-py">#!/usr/bin/env python3
+"""Collect Bristol listings from public employer ATS boards into feeds.json.
+Standard library only: no pip install required.
+Local test:  python .github/scripts/collect-feed.py
+Schedule:    .github/workflows/feeds.yml
+"""
+import json, re, urllib.request
+from datetime import datetime, timezone
+
+# kind: greenhouse | lever ; key: board slug ; name: display name ; sector: sector id
+COLLECTORS = [
+    {"kind": "greenhouse", "key": "graphcore", "name": "Graphcore", "sector": "tech"},
+    {"kind": "greenhouse", "key": "jjuk", "name": "Joe &amp; The Juice", "sector": "hospitality"},
+    # {"kind": "lever", "key": "exampleco", "name": "Example Co", "sector": "tech"},
+]
+
+def http_get(url):
+    req = urllib.request.Request(url, headers={
+        "Accept": "application/json",
+        "User-Agent": "bristol-student-jobs-feed/1.0"})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        return json.loads(r.read().decode("utf-8"))
+
+def classify(title):
+    t = (title or "").lower()
+    if re.search(r"graduate|graduate scheme", t): return "grad"
+    if re.search(r"intern|summer (student )?intern", t): return "intern"
+    if re.search(r"placement|industrial placement|year in industry", t): return "placement"
+    if re.search(r"part[- ]?time|vacation|seasonal|term-time|barista|chef|kitchen|waiter|"
+                 r"catering|restaurant|shop assistant|sales assistant|colleague|cashier|till", t): return "part"
+    if re.search(r"care assistant|support worker|healthcare|cleaner|cleaning|warehouse|"
+                 r"picker|packer|sorter|operative", t): return "entry"
+    if re.search(r"senior|principal|lead|director|manager|head of|chief|architect|fellow", t): return "experienced"
+    return "entry"
+
+jobs = []
+for c in COLLECTORS:
+    try:
+        if c["kind"] == "lever":
+            data = http_get("https://api.lever.co/v0/postings/%s?mode=json" % c["key"])
+            for p in data or []:
+                loc = (p.get("categories") or {}).get("location", "")
+                if not re.search(r"bristol", loc, re.I):
+                    continue
+                jobs.append({
+                    "id": "lv-%s" % p.get("id"), "title": p.get("text", ""),
+                    "company": c["name"], "location": loc,
+                    "type": classify(p.get("text", "")), "sector": c["sector"],
+                    "posted": (p.get("createdAt") or "")[:10], "url": p.get("hostedUrl", ""),
+                    "sponsor": False, "source": "lever cron"})
+        else:
+            data = http_get("https://boards-api.greenhouse.io/v1/boards/%s/jobs" % c["key"])
+            for j in data.get("jobs") or []:
+                loc = (j.get("location") or {}).get("name", "")
+                if not re.search(r"bristol", loc, re.I):
+                    continue
+                jobs.append({
+                    "id": "gh-%s" % j.get("id"), "title": j.get("title", ""),
+                    "company": c["name"], "location": loc,
+                    "type": classify(j.get("title", "")), "sector": c["sector"],
+                    "posted": (j.get("first_published", "") or "")[:10],
+                    "url": j.get("absolute_url", ""), "sponsor": False, "source": "greenhouse cron"})
+    except Exception as e:
+        print("skip %s: %s" % (c["name"], e))
+
+jobs.sort(key=lambda j: j.get("posted", ""), reverse=True)
+out = {
+    "schemaVersion": 1,
+    "generatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+    "source": "github-actions cron",
+    "jobs": jobs,
+}
+with open("feeds.json", "w", encoding="utf-8") as f:
+    json.dump(out, f, ensure_ascii=False, indent=2)
+print("wrote feeds.json with %d Bristol roles" % len(jobs))</pre>
+    <p style="font-size:12.5px;color:var(--ink-faint);margin:12px 0 0">Permissions needed: the workflow has <code>contents: write</code> only so it can commit feeds.json; no secrets are required because these employer boards are public. Keep aggregator boards (Indeed, Reed, CV Library, Totaljobs, DWP Find a Job) out of this feed: every <code>url</code> must be an employer-owned careers page or official ATS.</p>
+  </div>
+</section>
+<!-- Fit-checker modal -->
+<div class="qz-overlay" id="quiz-overlay" role="dialog" aria-modal="true" aria-labelledby="qz-title">
+  <div class="qz-panel">
+    <div class="qz-head">
+      <div>
+        <h3 id="qz-title">Test my fit</h3>
+        <div class="sub" id="qz-sub"></div>
+      </div>
+      <button class="qz-close" id="qz-close" aria-label="Close checker">✕</button>
+    </div>
+    <div class="qz-steps">
+      <span class="qz-step" data-step="1">1 · CV screening</span>
+      <span class="qz-step" data-step="2">2 · Skills &amp; certificates</span>
+      <span class="qz-step" data-step="3">3 · Skills exam</span>
+      <span class="qz-step" data-step="4">Fit result</span>
+    </div>
+    <div class="qz-body" id="qz-body"></div>
+    <div class="qz-foot">
+      <button class="btn btn-ghost" id="qz-back">Back</button>
+      <button class="btn btn-primary" id="qz-next">Next</button>
+    </div>
+  </div>
+</div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap cols">
+    <div>
+      <h4>Bristol Student Jobs</h4>
+      <p>A student-built hub for part-time work, internships, placements and graduate schemes at Bristol-based employers. Live listings are pulled from public employer job boards; directory links open each employer's own careers page.</p>
+    </div>
+    <div>
+      <h4>Essential official links</h4>
+      <ul>
+        <li><a href="https://www.gov.uk/student-visa" target="_blank" rel="noopener">GOV.UK — Student visa</a></li>
+        <li><a href="https://www.gov.uk/apply-national-insurance-number" target="_blank" rel="noopener">Apply for a National Insurance number</a></li>
+        <li><a href="https://www.gov.uk/national-minimum-wage-rates" target="_blank" rel="noopener">National minimum wage rates</a></li>
+        <li><a href="https://www.acas.org.uk/understanding-pay" target="_blank" rel="noopener">ACAS — pay and workplace rights</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Bristol institutions</h4>
+      <ul>
+        <li><a href="https://www.bristol.ac.uk/jobs/" target="_blank" rel="noopener">University of Bristol vacancies</a></li>
+        <li><a href="https://www.uwe.ac.uk/about/jobs" target="_blank" rel="noopener">UWE Bristol vacancies</a></li>
+        <li><a href="https://www.bristol.gov.uk/jobs" target="_blank" rel="noopener">Bristol City Council jobs</a></li>
+        <li><a href="https://careers.bbc.co.uk" target="_blank" rel="noopener">BBC careers</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap" style="margin-top:18px;font-size:12px">
+    Figures cited on this site are from ONS, Bristol City Council economic evidence and employer sources listed in the Guide. Always verify visa rules and pay rates on GOV.UK before acting. This site does not take applications; it links to official employer pages.
+  </div>
+</footer>
+
+<script>
+/* ================= DATA ================= */
+const SECTORS = [
+  {id:"hospitality", name:"Restaurants, cafés & bars", blurb:"City centre, Clifton and Cribbs Causeway: front-of-house, barista, kitchen and waiting shifts with rolling intake.", icon:'<path d="M5 3v7a3 3 0 0 0 3 3h0a3 3 0 0 0 3-3V3M8 3v18M17 3c-1.5 1.5-2 3.5-2 6s.8 3 2.5 3V21"/>'},
+  {id:"retail", name:"Shops & supermarkets", blurb:"Tills, stock, customer service and online-order shifts across Cabot Circus, Cribbs Causeway and neighbourhood stores.", icon:'<path d="M4 7h16l-1.5 12h-13z"/><path d="M9 10V7a3 3 0 0 1 6 0v3"/>'},
+  {id:"warehouse", name:"Warehouse, logistics & delivery", blurb:"Avonmouth and Filton distribution: picking, packing, sorting and warehouse shifts; applied on employer sites directly.", icon:'<path d="M3 21V9l9-5 9 5v12M3 21h18M9 21v-6h6v6"/>'},
+  {id:"care", name:"Healthcare & care services", blurb:"NHS Bristol, private care providers and support roles: healthcare assistants, support work, housekeeping and admin.", icon:'<path d="M12 21s-7-4.5-7-10a7 7 0 0 1 14 0c0 5.5-7 10-7 10z"/><path d="M12 8v5M9.5 10.5h5"/>'},
+  {id:"cleaning", name:"Cleaning & facilities services", blurb:"Contract cleaning, housekeeping, portering and estates support across offices, hospitals and retail sites.", icon:'<path d="M5 21l6-6M14 4l6 6-7 7H7v-6zM17 3l4 4"/>'},
+  {id:"aerospace", name:"Aerospace & advanced engineering", blurb:"The Filton cluster around Bristol: aircraft wings, engines, structures, defence systems and placements.", icon:'<path d="M2 16l20-6-8 3-3 7-2-5-7 1z"/>'},
+  {id:"tech", name:"Digital & technology", blurb:"Semiconductors, software, data, EV tech and digital services; graduate and internship pipelines.", icon:'<rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/>'},
+  {id:"finance", name:"Financial & professional services", blurb:"Investment platforms, law, accountancy and consulting; structured student schemes and vacation work.", icon:'<path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/>'},
+  {id:"creative", name:"Creative & media", blurb:"Animation, television, production and digital content; runners, trainees and project-based roles.", icon:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9l5 3-5 3z"/>'},
+  {id:"public", name:"Education & public services", blurb:"Two universities, the council and public bodies; large casual workforces with student-friendly rosters.", icon:'<path d="M3 10l9-6 9 6M5 9v11h14V9M10 20v-6h4v6"/>'}
+];
+
+/* feed: {kind:"greenhouse"|"lever", key:"slug"} ; size/roles = student-facing notes */
+const EMPLOYERS = [
+  {name:"Airbus", sector:"aerospace", url:"https://www.airbus.com/en/careers", size:"Filton site; one of Airbus's major UK commercial-aircraft locations", roles:"Early careers: apprenticeships, placements, graduate engineering programmes", feed:null},
+  {name:"Rolls-Royce", sector:"aerospace", url:"https://www.rolls-royce.com/careers", size:"Filton engineering presence in the Bristol corridor", roles:"Undergraduate placements, internships and graduate schemes in engineering", feed:null},
+  {name:"BAE Systems", sector:"aerospace", url:"https://www.baesystems.com/en/careers", size:"Defence programmes across the South West", roles:"Apprenticeships, industrial placements and graduate engineering programmes", feed:null},
+  {name:"GKN Aerospace", sector:"aerospace", url:"https://www.gknaerospace.com/", size:"Filton aerostructures and engineering supply chain", roles:"Engineering placements and technical apprenticeships", feed:null},
+  {name:"Boeing (Filton)", sector:"aerospace", url:"https://www.boeing.com/careers", size:"Research, technology and support operations at Filton", roles:"Internship and early-career opportunities listed on the global careers board (search Bristol / Filton)", feed:null},
+  {name:"Thales UK", sector:"aerospace", url:"https://www.thalesgroup.com/en/uk/careers", size:"Bristol defence, aerospace and digital systems site", roles:"Graduate scheme, internship and apprenticeship programmes", feed:null},
+  {name:"Leonardo UK", sector:"aerospace", url:"https://www.leonardo.com/en/careers", size:"Electronics and defence technology in the region", roles:"Engineering graduates and apprenticeships", feed:null},
+  {name:"Babcock", sector:"aerospace", url:"https://www.babcock.com/careers", size:"Engineering and defence support across the South West", roles:"Technical apprenticeships and graduate programmes", feed:null},
+  {name:"MBDA UK", sector:"aerospace", url:"https://www.mbda-systems.com/", size:"Missile systems engineering near the Filton cluster", roles:"Placement students, graduates and engineering apprentices", feed:null},
+  {name:"Renishaw", sector:"aerospace", url:"https://www.renishaw.com/en/", size:"Precision engineering and metrology; Wotton-under-Edge, within commuting distance of Bristol", roles:"Degree apprenticeships, undergraduate placements and graduate engineers", feed:null},
+
+  {name:"Graphcore", sector:"tech", url:"https://job-boards.greenhouse.io/graphcore", size:"Bristol-headquartered AI compute company (Semiconductor / SoftBank family)", roles:"Graduate engineers 2027, summer interns 2027, lab and technician roles; live board connected to this site", feed:{kind:"greenhouse", key:"graphcore"}},
+  {name:"Just Eat Takeaway.com", sector:"tech", url:"https://careers.justeattakeaway.com/en/vacancies", size:"Bristol office alongside global tech teams", roles:"Software, data, product and operations roles; filter vacancies by Bristol office", feed:null},
+  {name:"Zap-Map", sector:"tech", url:"https://www.zap-map.com/careers/", size:"Bristol-based EV charging mapping platform", roles:"Software, product and marketing roles; check careers page for internship availability", feed:null},
+
+  {name:"Hargreaves Lansdown", sector:"finance", url:"https://www.hl.co.uk/careers", size:"Bristol-headquartered investment platform; major private-sector local employer", roles:"Customer operations, tech, compliance and finance; student and early-career programmes", feed:null},
+  {name:"Osborne Clarke", sector:"finance", url:"https://www.osborneclarke.com/careers/", size:"International law firm with a Bristol office", roles:"Vacation schemes, legal apprenticeships and training contracts", feed:null},
+  {name:"Burges Salmon", sector:"finance", url:"https://www.burges-salmon.com/", size:"Bristol-founded commercial law firm", roles:"Vacation schemes, work experience and training contract applications", feed:null},
+
+  {name:"Aardman Animations", sector:"creative", url:"https://www.aardman.com/careers/", size:"World-famous animation studio based in Bristol (Wallace & Gromit)", roles:"Production runners, studio production, technical and occasional internship openings", feed:null},
+  {name:"BBC Bristol", sector:"creative", url:"https://careers.bbc.co.uk", size:"Long-standing network production and journalism base in Bristol", roles:"Apprenticeships, production trainee schemes and technical placements; search BBC careers for Bristol", feed:null},
+  {name:"ITV News West Country", sector:"creative", url:"https://www.itvcareers.co.uk/", size:"Regional television news production in Bristol", roles:"Production and journalism trainees advertised centrally on ITV Careers", feed:null},
+
+  {name:"Bristol NHS Foundation Trust", sector:"care", url:"https://www.jobs.nhs.uk/?searchText=Bristol", size:"Formed July 2026 from two Bristol trusts; more than 28,000 staff across the city region", roles:"Healthcare assistants (bank), reception, admin, pharmacy support, portering and estates; flexible student rosters; no clinical degree needed for support roles", feed:null},
+  {name:"University of Bristol", sector:"public", url:"https://www.bristol.ac.uk/jobs/", size:"Around 9,000 staff; large casual workforce across campuses", roles:"Student ambassadors, library and admin support, technician roles; jobs listed on the staff vacancies board", feed:null},
+  {name:"UWE Bristol", sector:"public", url:"https://www.uwe.ac.uk/about/jobs", size:"Around 4,200 staff; Unitemps supplies casual campus work", roles:"Unitemps casual roles, teaching support, admin and student-facing positions", feed:null},
+  {name:"Bristol City Council", sector:"public", url:"https://www.bristol.gov.uk/jobs", size:"Major local-government employer across services", roles:"Summer activity schemes, libraries, events, apprenticeships and school-based support", feed:null},
+  {name:"Wessex Water", sector:"public", url:"https://www.wessexwater.co.uk/", size:"Regional water utility serving Bristol and the south-west", roles:"Engineering, science and customer-service apprenticeships; vacation work occasionally advertised", feed:null},
+
+  /* ---- restaurants, cafes and bars (employer careers sites only) ---- */
+  {name:"Nando's Bristol", sector:"hospitality", url:"https://www.nandos.co.uk/careers", size:"Restaurants across Bristol, Clifton and Cribbs Causeway", roles:"Front-of-house, host and kitchen team shifts; flexible student rota; tips; no experience required for team roles", feed:null},
+  {name:"Pret A Manger", sector:"hospitality", url:"https://pret.csod.com/ux/ats/careersite/5/home?c=pret", size:"City-centre and campus-edge shops; direct employer ATS board", roles:"Team member, barista and shop-leader tracks with structured paid training; search Bristol shops", feed:null},
+  {name:"Starbucks UK (EMEA careers board)", sector:"hospitality", url:"https://www.starbucksemeacareers.com/en/Search", size:"Stores across Bristol shopping areas and transport hubs", roles:"Barista and shift supervisor roles; filter location to Bristol on the employer board", feed:null},
+  {name:"wagamama", sector:"hospitality", url:"https://jobs.wagamama.uk/en-gb/", size:"Harbourside and Cribbs restaurants", roles:"Front-of-house and kitchen team; two-hour discovery session; personality-focused; restaurant roles do not usually sponsor visas", feed:null},
+  {name:"Caffè Nero", sector:"hospitality", url:"https://careers.caffenero.com/search", size:"High-street coffee shops around the university areas", roles:"Barista and café assistant roles; search Bristol on the employer vacancies page", feed:null},
+  {name:"Greggs", sector:"hospitality", url:"https://careers.greggs.co.uk/", size:"City-centre and neighbourhood food shops", roles:"Team member and shift-leading roles; food-handling training provided on induction", feed:null},
+  {name:"itsu", sector:"hospitality", url:"https://www.itsu.com/jobs2/", size:"Central Bristol counter restaurant", roles:"Kitchen and front-counter team; flexible shift patterns around study timetables", feed:null},
+  {name:"GAIL's Bakery", sector:"hospitality", url:"https://jobs.gailsbread.co.uk/search", size:"Cafés and bakeries; filter Bristol on the search page", roles:"Café team and bakery support roles; barista training path", feed:null},
+  {name:"Joe & The Juice", sector:"hospitality", url:"https://job-boards.eu.greenhouse.io/jjuk", size:"Bristol Cribbs Causeway store; live employer board connected to this hub", roles:"Shop team and barista roles; short initial online screening before interview", feed:{kind:"greenhouse", key:"jjuk", sector:"hospitality"}},
+
+  /* ---- shops and supermarkets ---- */
+  {name:"Tesco store colleagues", sector:"retail", url:"https://www.tescocareers.com/store-colleagues/", size:"Superstores, Express branches and online picking across Bristol", roles:"Customer assistant, checkout and stock replenishment; early, late and weekend student shifts", feed:null},
+  {name:"Boots UK", sector:"retail", url:"https://www.boots.jobs/", size:"High-street and Cribbs stores", roles:"Customer advisor and pharmacy-counter support; flexible and seasonal contracts", feed:null},
+  {name:"Superdrug", sector:"retail", url:"https://www.superdrug.jobs/en-gb/search", size:"Health and beauty stores in Bristol", roles:"Retail team member and beauty advisor entry roles; filter Bristol on the employer board", feed:null},
+  {name:"Morrisons", sector:"retail", url:"https://www.morrisons.jobs/", size:"Local supermarkets and regional picking operations", roles:"Customer service and store picking roles; part-time and vacation contracts", feed:null},
+  {name:"Lidl GB", sector:"retail", url:"https://careers.lidl.co.uk/", size:"Bristol and Emersons Green stores", roles:"Customer assistant, warehouse support and cleaning shifts; online assessment as part of applications", feed:null},
+  {name:"Sainsbury's", sector:"retail", url:"https://www.sainsburys.co.uk/careers", size:"Stores and online grocery operations around Bristol", roles:"Store colleague and online order picking; search vacancies by Bristol postcode", feed:null},
+  {name:"Primark", sector:"retail", url:"https://www.primark.com/en-gb/careers", size:"Cabot Circus flagship store", roles:"Sales-floor and stockroom roles; peak vacation intake before holidays", feed:null},
+  {name:"First Bus West of England", sector:"retail", url:"https://www.firstbus.co.uk/careers", size:"Main local bus operator across Bristol and the surrounding area", roles:"Customer service and operational apprenticeships; driving roles require a full licence and minimum age", feed:null},
+
+  /* ---- warehouse, logistics and delivery ---- */
+  {name:"DHL UK", sector:"warehouse", url:"https://careers.dhl.com/uk/en", size:"South-West distribution sites near the Bristol corridor", roles:"Warehouse operative, sorter and shift admin; daytime and night shift patterns; filter Bristol / South West", feed:null},
+  {name:"Amazon fulfilment (UK vacancies)", sector:"warehouse", url:"https://www.amazon.jobs/en/search?loc_query=Bristol%2C%20UK&base_query=warehouse", size:"Avonmouth and regional fulfilment operations", roles:"Warehouse associate: picking, packing and shipping; direct employee roles on the employer site", feed:null},
+  {name:"Evri", sector:"warehouse", url:"https://www.evri.com/careers", size:"Bristol sortation and delivery depots", roles:"Warehouse sorter and depot operative employee roles; note: many courier driver roles are self-employed and are not allowed on a Student visa", feed:null},
+  {name:"Ocado Group", sector:"warehouse", url:"https://www.ocadogroup.com/careers", size:"Customer-fulfilment and logistics network serving the South West", roles:"Warehouse and operations vacancies; search by nearest location to Bristol", feed:null},
+  {name:"Port of Bristol / Avonmouth logistics", sector:"warehouse", url:"https://www.bristolport.co.uk/", size:"Port, warehousing and distribution hub at Avonmouth and Severnside", roles:"Warehouse, logistics and administrative shifts; employers on the port estate recruit on rolling intake", feed:null},
+
+  /* ---- healthcare and care services ---- */
+  {name:"Bupa careers", sector:"care", url:"https://careers.bupa.co.uk/", size:"Care homes and health services across the South West region", roles:"Care assistant and support roles with paid induction and mandatory training; filter locations near Bristol", feed:null},
+  {name:"Priory Group", sector:"care", url:"https://www.priorygroup.com/careers", size:"Healthcare, wellbeing and education services in the region", roles:"Support worker and healthcare-assistant entry routes; some roles ask for a short care certificate", feed:null},
+
+  /* ---- cleaning and facilities ---- */
+  {name:"Mitie", sector:"cleaning", url:"https://www.mitie.com/careers/", size:"UK facilities contracts with Bristol commercial, retail and public sites", roles:"Cleaner, housekeeper and site-support roles; part-time and early-morning shifts", feed:null},
+  {name:"OCS UK", sector:"cleaning", url:"https://www.ocs.com/uk/careers", size:"Facilities management across Bristol offices, venues and healthcare sites", roles:"Cleaning, portering and hospitality-support roles; flexible contracted hours", feed:null},
+  {name:"Serco", sector:"cleaning", url:"https://www.serco.com/careers", size:"Public-service and facilities contracts in the region", roles:"Cleaning and estates support; search Bristol on the employer vacancies board", feed:null},
+  {name:"ISS UK", sector:"cleaning", url:"https://www.iss.co.uk/careers", size:"Facilities services in Bristol offices, hospitals and retail sites", roles:"Cleaning team member and facilities support; shift-based part-time contracts", feed:null}
+];
+
+/* Direct employer channels: each card opens that employer's own careers page or official ATS */
+const CHANNELS = [
+  /* restaurants, cafes, bars */
+  {title:"Nando's Bristol — restaurant team jobs", company:"Nando's", sector:"hospitality", type:"part", location:"Bristol city centre, Clifton, Cribbs Causeway", url:"https://www.nandos.co.uk/careers", source:"channel", note:"Team member and kitchen roles; choose a Bristol restaurant on the employer site; tips and flexible shifts"},
+  {title:"Pret A Manger — shop vacancies (employer ATS)", company:"Pret A Manger", sector:"hospitality", type:"part", location:"Bristol city centre shops", url:"https://pret.csod.com/ux/ats/careersite/5/home?c=pret", source:"channel", note:"Direct employer application board; barista training included; filter shop location to Bristol"},
+  {title:"Starbucks UK — store barista vacancies", company:"Starbucks", sector:"hospitality", type:"part", location:"Bristol stores", url:"https://www.starbucksemeacareers.com/en/Search", source:"channel", note:"Official EMEA careers board; search Bristol; part-time and seasonal store roles"},
+  {title:"wagamama Bristol — front-of-house and kitchen", company:"wagamama", sector:"hospitality", type:"part", location:"Harbourside and Cribbs", url:"https://jobs.wagamama.uk/en-gb/", source:"channel", note:"No-experience-needed discovery session; restaurant roles generally do not offer sponsorship"},
+  {title:"Caffè Nero — barista and café assistant jobs", company:"Caffè Nero", sector:"hospitality", type:"part", location:"Bristol high-street cafés", url:"https://careers.caffenero.com/search", source:"channel", note:"Employer vacancy search; set location to Bristol before applying"},
+  {title:"Greggs — shop team member vacancies", company:"Greggs", sector:"hospitality", type:"part", location:"Neighbourhood and city-centre shops", url:"https://careers.greggs.co.uk/", source:"channel", note:"Food-handling training given at induction; early-morning and weekend shifts available"},
+  /* shops and supermarkets */
+  {title:"Tesco — store colleague jobs in Bristol", company:"Tesco", sector:"retail", type:"part", location:"Stores and Express branches across Bristol", url:"https://www.tescocareers.com/store-colleagues/", source:"channel", note:"Checkout, customer service and stock; part-time contracts and holiday seasonal posts"},
+  {title:"Boots — customer advisor vacancies", company:"Boots UK", sector:"retail", type:"part", location:"High-street and Cribbs stores", url:"https://www.boots.jobs/", source:"channel", note:"Flexible student-friendly contracts; search Bristol on the employer board"},
+  {title:"Superdrug — retail team vacancies", company:"Superdrug", sector:"retail", type:"part", location:"Bristol stores", url:"https://www.superdrug.jobs/en-gb/search", source:"channel", note:"Employer ATS search; store team and beauty advisor entry roles"},
+  {title:"Morrisons — customer and picking jobs", company:"Morrisons", sector:"retail", type:"part", location:"Bristol area supermarkets", url:"https://www.morrisons.jobs/", source:"channel", note:"Store customer service and online picking; vacation contracts advertised before breaks"},
+  {title:"Lidl GB — customer assistant vacancies", company:"Lidl", sector:"retail", type:"part", location:"Bristol and Emersons Green", url:"https://careers.lidl.co.uk/", source:"channel", note:"Online assessment first; strong rates for weekend shifts; filter Bristol openings"},
+  {title:"Primark — sales floor and stockroom roles", company:"Primark", sector:"retail", type:"part", location:"Cabot Circus, Bristol", url:"https://www.primark.com/en-gb/careers", source:"channel", note:"Peak-season vacation intake; apply on the employer careers page"},
+  /* warehouse and logistics */
+  {title:"DHL — warehouse operative vacancies (South West)", company:"DHL", sector:"warehouse", type:"entry", location:"Distribution sites near Bristol", url:"https://careers.dhl.com/uk/en", source:"channel", note:"Picking, packing and sortation employee roles; search Bristol / South West locations"},
+  {title:"Amazon fulfilment centre — warehouse associate search", company:"Amazon", sector:"warehouse", type:"entry", location:"Avonmouth and regional sites", url:"https://www.amazon.jobs/en/search?loc_query=Bristol%2C%20UK&base_query=warehouse", source:"channel", note:"Direct employer site; employee warehouse roles; not courier self-employment"},
+  {title:"Evri — depot and warehouse vacancies", company:"Evri", sector:"warehouse", type:"entry", location:"Bristol depots", url:"https://www.evri.com/careers", source:"channel", note:"Apply for employed sorter/depot roles; avoid self-employed courier listings on a Student visa"},
+  {title:"Ocado Group — operations and warehouse jobs", company:"Ocado Group", sector:"warehouse", type:"entry", location:"South West network", url:"https://www.ocadogroup.com/careers", source:"channel", note:"Search by commutable location; shifts include early and late patterns"},
+  /* care and healthcare */
+  {title:"NHS Bristol — bank support, admin and portering roles", company:"Bristol NHS Foundation Trust", sector:"care", type:"entry", location:"Bristol hospitals and community sites", url:"https://www.jobs.nhs.uk/?searchText=Bristol", source:"channel", note:"Many support roles need no clinical qualification; check shift patterns against term dates"},
+  {title:"Bupa — care assistant vacancies (South West)", company:"Bupa", sector:"care", type:"entry", location:"Care homes near Bristol", url:"https://careers.bupa.co.uk/", source:"channel", note:"Paid induction and mandatory training; filter location to the Bristol area"},
+  {title:"Priory Group — support worker entry routes", company:"Priory Group", sector:"care", type:"entry", location:"Regional services", url:"https://www.priorygroup.com/careers", source:"channel", note:"Care Certificate training may be provided; read the advert for location and sponsorship details"},
+  /* cleaning and facilities */
+  {title:"Mitie — cleaner and housekeeper jobs", company:"Mitie", sector:"cleaning", type:"entry", location:"Bristol commercial and public sites", url:"https://www.mitie.com/careers/", source:"channel", note:"Part-time early-morning and evening cleaning shifts; search Bristol on the employer board"},
+  {title:"OCS UK — facilities and cleaning vacancies", company:"OCS", sector:"cleaning", type:"entry", location:"Bristol offices and venues", url:"https://www.ocs.com/uk/careers", source:"channel", note:"Portering, cleaning and hospitality support; flexible contracted hours"},
+  {title:"ISS UK — cleaning team member jobs", company:"ISS", sector:"cleaning", type:"entry", location:"Bristol sites", url:"https://www.iss.co.uk/careers", source:"channel", note:"Shift-based facilities roles; note minimum age and shift-start time before applying"},
+  /* structured student schemes kept from the original directory */
+  {title:"University of Bristol vacancies (casual, student and support roles)", company:"University of Bristol", sector:"public", type:"part", location:"Bristol — campus", url:"https://www.bristol.ac.uk/jobs/", source:"channel", note:"Filter casual and part-time roles; student ambassador schemes open each term"},
+  {title:"UWE Bristol vacancies and Unitemps casual work", company:"UWE Bristol", sector:"public", type:"part", location:"Frenchay & City campuses", url:"https://www.uwe.ac.uk/about/jobs", source:"channel", note:"Unitemps supplies short-term paid campus work with student-friendly hours"},
+  {title:"Hargreaves Lansdown early-career and vacancies board", company:"Hargreaves Lansdown", sector:"finance", type:"grad", location:"Anchor Road, Bristol Harbourside", url:"https://www.hl.co.uk/careers", source:"channel", note:"Check student and graduate programmes plus customer operations openings"},
+  {title:"Aardman animation careers — production and studio roles", company:"Aardman Animations", sector:"creative", type:"intern", location:"Bristol harbour-side studio", url:"https://www.aardman.com/careers/", source:"channel", note:"Openings appear seasonally; follow the studio and apply when production roles post"},
+  {title:"Airbus early careers — Filton placements and graduate programmes", company:"Airbus", sector:"aerospace", type:"grad", location:"Filton, north Bristol", url:"https://www.airbus.com/en/careers", source:"channel", note:"Placement and graduate schemes recruit in annual cycles; note closing dates"},
+  {title:"Just Eat Takeaway.com vacancies — Bristol office", company:"Just Eat Takeaway", sector:"tech", type:"entry", location:"Bristol office", url:"https://careers.justeattakeaway.com/en/vacancies", source:"channel", note:"Filter the vacancy list by the Bristol location tag"},
+  {title:"Bristol City Council jobs — schools, events and apprenticeships", company:"Bristol City Council", sector:"public", type:"entry", location:"Across Bristol", url:"https://www.bristol.gov.uk/jobs", source:"channel", note:"Seasonal events and school-support roles suit vacation work"},
+  {title:"BBC careers — Bristol production and technology openings", company:"BBC", sector:"creative", type:"grad", location:"Broadcasting House, Bristol", url:"https://careers.bbc.co.uk", source:"channel", note:"Trainee and apprenticeship schemes open in cohorts; sign up for alerts"},
+  {title:"First Bus careers — customer service and operational roles", company:"First Bus", sector:"retail", type:"entry", location:"Bristol depots", url:"https://www.firstbus.co.uk/careers", source:"channel", note:"Customer service roles suit students; driving roles require a full licence and minimum age"}
+];
+
+const TYPE_LABELS = {part:"Part-time", intern:"Internship", placement:"Placement year", grad:"Graduate scheme", entry:"Entry-level", experienced:"Experienced"};
+const SECTOR_NAME = {}; SECTORS.forEach(s=>SECTOR_NAME[s.id]=s.name);
+const STORE = {feeds:"bsj_feeds_v1", jobs:"bsj_live_jobs_v1", saved:"bsj_saved_v1", sync:"bsj_sync_v1", sched:"bsj_sched_v1"};
+(function(){
+"use strict";
+/* ---------- state & storage ---------- */
+const BUILTIN_FEEDS = [
+  {name:"Graphcore", kind:"greenhouse", key:"graphcore", sector:"tech", builtin:true},
+  {name:"Joe & The Juice", kind:"greenhouse", key:"jjuk", sector:"hospitality", builtin:true}
+];
+let state = {q:"", type:"", sector:"", sort:"new", savedOnly:false};
+let liveJobs = [];        // fresh from public boards
+let importedJobs = [];     // from JSON file import
+let scheduledJobs = [];    // from connected cron feeds.json
+let schedUrl = "";         // connected cron JSON URL
+let schedStatus = null;    // {t:"ok"|"err"|"idle", n, at, source, msg}
+let userFeeds = [];
+let saved = new Set();
+let syncLog = [];
+let lastSync = null;
+
+function load(key, fallback){ try{ const v=localStorage.getItem(key); return v?JSON.parse(v):fallback; }catch(e){ return fallback; } }
+function save(key, val){ try{ localStorage.setItem(key, JSON.stringify(val)); }catch(e){} }
+userFeeds = load(STORE.feeds, []);
+saved = new Set(load(STORE.saved, []));
+const savedJobs = load(STORE.jobs, {});
+liveJobs = savedJobs.live || [];
+importedJobs = savedJobs.imported || [];
+scheduledJobs = savedJobs.scheduled || [];
+const sched = load(STORE.sched, {});
+schedUrl = sched.url || "";
+schedStatus = sched.status || null;
+lastSync = load(STORE.sync, null);
+
+const $ = s => document.querySelector(s);
+const el = (tag, cls, html) => { const n=document.createElement(tag); if(cls)n.className=cls; if(html!=null)n.innerHTML=html; return n; };
+function esc(s){ return String(s==null?"":s).replace(/[&<>"']/g, c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+function fmtDate(iso){ if(!iso) return "Always open"; const d=new Date(iso+"T00:00:00"); if(isNaN(d)) return "Always open"; return d.toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"}); }
+function classify(title){ const t=title.toLowerCase();
+  if(/graduate|graduate scheme/.test(t)) return "grad";
+  if(/intern|summer (student )?intern/.test(t)) return "intern";
+  if(/placement|industrial placement|year in industry/.test(t)) return "placement";
+  if(/part[- ]?time|vacation work|seasonal|term-time/.test(t)) return "part";
+  if(/barista|chef|kitchen|waiter|waiting staff|catering|restaurant|hospitality|host\b|front of house|floor staff/.test(t)) return "part";
+  if(/shop assistant|customer assistant|sales assistant|colleague|cashier|till|retail assistant/.test(t)) return "part";
+  if(/care assistant|support worker|healthcare assistant|care worker|domiciliary/.test(t)) return "entry";
+  if(/cleaner|cleaning|housekeeper|porter|portering|housekeeping/.test(t)) return "entry";
+  if(/warehouse|picker|packer|sortation|sorter|operative|stockroom|picking|warehouse associate/.test(t)) return "entry";
+  if(/senior|staff|principal|lead|director|manager|head of|chief|architect|fellow|vp\b|president|specialist engineer\b/.test(t)) return "experienced";
+  return "entry";
+}
+function log(msg){ syncLog.push(new Date().toLocaleTimeString("en-GB")+"  "+msg); if(syncLog.length>40) syncLog.shift(); const box=$("#sync-log"); if(box) box.textContent=syncLog.join("\n") || "Sync log appears here."; }
+
+/* ---------- feed fetching ---------- */
+function ghUrl(key){ return "https://boards-api.greenhouse.io/v1/boards/"+encodeURIComponent(key)+"/jobs"; }
+function leverUrl(key){ return "https://api.lever.co/v0/postings/"+encodeURIComponent(key)+"?mode=json"; }
+
+async function fetchFeed(feed){
+  const url = feed.kind==="lever" ? leverUrl(feed.key) : ghUrl(feed.key);
+  const res = await fetch(url, {headers:{Accept:"application/json"}});
+  if(!res.ok) throw new Error("HTTP "+res.status);
+  const data = await res.json();
+  let rows = [];
+  if(feed.kind==="lever"){
+    (Array.isArray(data)?data:[]).forEach(p=>{
+      const loc=(p.categories&&p.categories.location)||"";
+      if(!/bristol/i.test(loc)) return;
+      rows.push({id:"lv-"+p.id, title:p.text, company:feed.name, location:loc,
+        type:classify(p.text), sector:feed.sector||"tech",
+        posted:p.createdAt?new Date(p.createdAt).toISOString().slice(0,10):"",
+        url:p.hostedUrl, sponsor:false, source:"live", feed:feed.name});
+    });
+  } else {
+    (data.jobs||[]).forEach(j=>{
+      const loc=(j.location&&j.location.name)||"";
+      if(!/bristol/i.test(loc)) return;
+      rows.push({id:"gh-"+j.id, title:j.title, company:feed.name, location:loc,
+        type:classify(j.title), sector:feed.sector||"tech",
+        posted:(j.first_published||"").slice(0,10), url:j.absolute_url,
+        sponsor:false, source:"live", feed:feed.name});
+    });
+  }
+  return rows;
+}
+
+async function runSync(silent){
+  const feeds = BUILTIN_FEEDS.concat(userFeeds);
+  const fresh = []; let ok=0, fail=0;
+  for(const f of feeds){
+    try{
+      const rows = await fetchFeed(f);
+      fresh.push(...rows); ok++;
+      if(!silent) log((rows.length? "OK" : "OK (no Bristol-located roles)")+" — "+f.name+": "+rows.length+" Bristol roles");
+      f._status = rows.length?{t:"ok",n:rows.length}:{t:"ok",n:0};
+    }catch(e){
+      fail++; f._status={t:"err",n:0};
+      if(!silent) log("FAILED — "+f.name+": "+e.message+" (kept previous listings; add this board's JSON via Import)");
+    }
+  }
+  liveJobs = fresh;
+  await fetchScheduled();
+  persistJobs();
+  if(ok>0){ lastSync = new Date().toISOString(); save(STORE.sync, lastSync); }
+  renderSyncStatus(); renderJobs(); renderHomeLatest(); renderStats();
+  if(!silent) log("Sync complete: "+fresh.length+" live board role(s); "+scheduledJobs.length+" scheduled role(s); "+importedJobs.length+" imported; "+fail+" board(s) unavailable.");
+}
+
+/* ---------- scheduled (cron) feed ---------- */
+function persistJobs(){ save(STORE.jobs, {live:liveJobs, imported:importedJobs, scheduled:scheduledJobs}); }
+function persistSched(){ save(STORE.sched, {url:schedUrl, status:schedStatus}); }
+
+function mapScheduled(j, fallbackSource){
+  const title=j.title||"";
+  const type = TYPE_LABELS[j.type] ? j.type
+    : /intern/i.test(title) ? "intern"
+    : /graduat/i.test(title) ? "grad"
+    : /placement|industrial year/i.test(title) ? "placement"
+    : /part[- ]?time|barista|waiter|chef|cafe|café|shop|retail|till|cashier/i.test(title) ? "part"
+    : "entry";
+  return {id:j.id||("sch-"+Math.random().toString(36).slice(2,9)),
+    title:title, company:j.company||"Imported employer", location:j.location||"Bristol",
+    type:type, sector:j.sector||"public", posted:j.posted||"", url:j.url,
+    sponsor:!!j.sponsor, source:"scheduled", feed:j.source||fallbackSource||"scheduled feed"};
+}
+
+function renderSchedStatus(){
+  const box=$("#sched-status"); if(!box) return;
+  if(!schedUrl){ box.className="sched-status"; box.textContent="No scheduled feed connected. Listings currently come from live board sync and employer-website links."; return; }
+  const st=schedStatus||{t:"idle"};
+  if(st.t==="ok"){ box.className="sched-status sched-ok";
+    box.textContent="Connected: "+st.n+" scheduled role(s) from "+(st.source||"scheduled feed")+(st.at?" — fetched "+new Date(st.at).toLocaleTimeString("en-GB"):"")+"."; }
+  else if(st.t==="err"){ box.className="sched-status sched-err";
+    box.textContent="Last fetch failed: "+st.msg+". Previous scheduled listings were kept; check the URL (use a raw.githubusercontent.com link) and press Test URL."; }
+  else { box.className="sched-status"; box.textContent="Feed URL saved to this browser. Press Sync now or Test URL to fetch it."; }
+}
+
+async function fetchScheduled(persistUrl){
+  if(persistUrl===undefined) persistUrl=true;
+  if(!schedUrl){ scheduledJobs=[]; schedStatus={t:"idle"}; persistJobs(); if(persistUrl) persistSched(); renderSchedStatus(); return; }
+  try{
+    const res = await fetch(schedUrl, {cache:"no-store", headers:{Accept:"application/json"}});
+    if(!res.ok) throw new Error("HTTP "+res.status+" (URL may be 404 or blocked by CORS)");
+    const parsed = await res.json();
+    const arr = Array.isArray(parsed) ? parsed : (parsed.jobs || []);
+    const valid = arr.filter(j=>j && j.title && j.url);
+    const src = (!Array.isArray(parsed) && parsed.source) || "scheduled feed";
+    scheduledJobs = valid.map(j=>mapScheduled(j, src));
+    schedStatus = {t:"ok", n:scheduledJobs.length, at:new Date().toISOString(), source:src};
+    persistJobs(); if(persistUrl) persistSched(); renderSchedStatus();
+    log("Scheduled feed: "+scheduledJobs.length+" role(s) loaded from "+src+".");
+  }catch(e){
+    schedStatus = {t:"err", msg:e.message};
+    if(persistUrl) persistSched(); renderSchedStatus();
+    log("Scheduled feed FAILED: "+e.message+" (previous scheduled listings kept).");
+  }
+  renderJobs(); renderHomeLatest(); renderStats(); renderSyncStatus();
+}
+
+/* ---------- combined dataset ---------- */
+function allListings(){
+  const channels = CHANNELS.map(c=>({...c, id:"ch-"+c.title.replace(/\W+/g,"-").slice(0,40)}));
+  return channels.concat(liveJobs).concat(scheduledJobs).concat(importedJobs);
+}
+
+/* ---------- rendering ---------- */
+function renderStats(){
+  $("#stat-employers").textContent = EMPLOYERS.length;
+  $("#stat-live").textContent = liveJobs.length;
+  $("#stat-channels").textContent = CHANNELS.length;
+  $("#stat-sectors").textContent = SECTORS.length;
+}
+
+function renderSectorTiles(){
+  const wrap = $("#sector-tiles"); wrap.textContent="";
+  SECTORS.forEach(s=>{
+    const n = EMPLOYERS.filter(e=>e.sector===s.id).length;
+    const tile = el("div","tile");
+    tile.innerHTML =
+      '<h3><span class="icon"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+s.icon+'</svg></span>'+esc(s.name)+"</h3>"+
+      "<p>"+esc(s.blurb)+"</p>"+
+      '<div class="meta">'+n+" employers listed · <a href=\"#jobs\" data-sector=\""+s.id+"\">Browse roles →</a></div>";
+    tile.querySelector("a").addEventListener("click",()=>{ state.sector=s.id; $("#job-sector").value=s.id; });
+    wrap.appendChild(tile);
+  });
+}
+
+function badgeFor(job){
+  let html = '<span class="badge type-'+job.type+'">'+TYPE_LABELS[job.type]+"</span>";
+  if(job.source==="live") html += '<span class="badge live">Live · '+esc(job.feed||job.company)+"</span>";
+  else if(job.source==="scheduled") html += '<span class="badge sched">Scheduled · '+esc(job.feed||job.company)+"</span>";
+  else html += '<span class="badge channel">Employer website</span>';
+  if(job.sponsor) html += '<span class="badge sponsor">May sponsor – check advert</span>';
+  return html;
+}
+
+function jobCard(job){
+  const card = el("div","job-card");
+  const savedHit = saved.has(job.id);
+  card.innerHTML =
+    '<div class="main">'+
+      '<div class="badges">'+badgeFor(job)+"</div>"+
+      "<h3><a href=\""+esc(job.url)+"\" target=\"_blank\" rel=\"noopener\">"+esc(job.title)+"</a></h3>"+
+      '<div class="meta-row">'+
+        '<span class="item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>'+esc(job.company)+" · "+esc(job.location)+"</span>"+
+        '<span class="item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>'+fmtDate(job.posted)+"</span>"+
+        (job.note?'<span class="item">'+esc(job.note)+"</span>":"")+
+      "</div></div>"+
+    '<div class="actions">'+
+      '<a class="btn btn-primary btn-sm" href="'+esc(job.url)+'" target="_blank" rel="noopener">Apply</a>'+
+      '<button class="btn btn-ghost btn-sm test-open" data-id="'+esc(job.id)+'">Test myself</button>'+
+      '<button class="bookmark'+(savedHit?" saved":"")+'" data-id="'+esc(job.id)+'" aria-label="Save role" title="Save role"><svg width="15" height="15" viewBox="0 0 24 24" fill="'+(savedHit?"currentColor":"none")+'" stroke="currentColor" stroke-width="2"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button>'+
+    "</div>";
+  card.querySelector(".bookmark").addEventListener("click", function(){
+    if(saved.has(job.id)){ saved.delete(job.id); this.classList.remove("saved"); this.querySelector("svg").setAttribute("fill","none"); }
+    else { saved.add(job.id); this.classList.add("saved"); this.querySelector("svg").setAttribute("fill","currentColor"); }
+    save(STORE.saved, [...saved]); renderSavedLabel();
+  });
+  return card;
+}
+
+function filteredListings(){
+  let list = allListings();
+  if(state.type) list = list.filter(j=>j.type===state.type);
+  if(state.sector) list = list.filter(j=>j.sector===state.sector);
+  if(state.q){ const q=state.q.toLowerCase(); list=list.filter(j=>(j.title+" "+j.company+" "+j.location).toLowerCase().includes(q)); }
+  if(state.savedOnly) list = list.filter(j=>saved.has(j.id));
+  list.sort((a,b)=>{
+    if(state.sort==="title") return a.title.localeCompare(b.title);
+    if(state.sort==="old") return (a.posted||"9999").localeCompare(b.posted||"9999");
+    return (b.posted||"").localeCompare(a.posted||"");
+  });
+  return list;
+}
+
+function renderJobs(){
+  const list = filteredListings();
+  $("#job-count").textContent = list.length+" "+(list.length===1?"role":"roles");
+  const box = $("#job-list"); box.textContent="";
+  $("#job-empty").style.display = list.length?"none":"block";
+  list.forEach(j=>box.appendChild(jobCard(j)));
+  const note = $("#sync-note");
+  note.textContent = lastSync ? "Synced "+fmtDate(lastSync.slice(0,10))+" · "+new Date(lastSync).toLocaleTimeString("en-GB") : "No sync yet — press Sync now on the Data Sync page";
+}
+
+function renderHomeLatest(){
+  const box = $("#home-latest"); box.textContent="";
+  const studentTypes = ["part","intern","placement","grad","entry"];
+  const fresh = liveJobs.filter(j=>studentTypes.includes(j.type))
+    .sort((a,b)=>b.posted.localeCompare(a.posted)).slice(0,6);
+  const pool = fresh.length? fresh : CHANNELS.slice(0,6).map(c=>({...c,id:"ch-"+c.title.replace(/\W+/g,"-").slice(0,40)}));
+  pool.forEach(j=>box.appendChild(jobCard(j)));
+}
+
+function renderEmployers(){
+  const wrap = $("#employer-groups"); wrap.textContent="";
+  SECTORS.forEach(sec=>{
+    const list = EMPLOYERS.filter(e=>e.sector===sec.id);
+    if(!list.length) return;
+    const g = el("div","emp-group");
+    g.innerHTML = "<h2>"+esc(sec.name)+" · "+list.length+"</h2>";
+    const grid = el("div","emp-grid");
+    list.forEach(e=>{
+      const card = el("div","emp-card");
+      const liveMarkup = e.feed
+        ? '<span class="dot">Public job board connected</span>'
+        : '<span class="dot web">Careers website link</span>';
+      card.innerHTML =
+        '<div class="emp-top"><h3>'+esc(e.name)+"</h3>"+liveMarkup+"</div>"+
+        "<p>"+esc(e.size)+"</p>"+
+        "<p>"+esc(e.roles)+"</p>"+
+        '<div class="emp-foot"><span class="size">Bristol or wider Bristol area</span>'+
+        '<a class="btn btn-ghost btn-sm" href="'+esc(e.url)+'" target="_blank" rel="noopener">Open careers page '+
+        '<svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17L17 7M9 7h8v8"/></svg></a></div>';
+      grid.appendChild(card);
+    });
+    g.appendChild(grid); wrap.appendChild(g);
+  });
+}
+
+function renderSyncStatus(){
+  const rows = $("#feed-list"); rows.textContent="";
+  const feeds = BUILTIN_FEEDS.concat(userFeeds);
+  feeds.forEach((f,i)=>{
+    const st = f._status || {t:"idle"};
+    const pill = st.t==="ok" ? '<span class="status-pill ok">'+(st.n? st.n+" Bristol roles":"no Bristol roles")+'</span>'
+      : st.t==="err" ? '<span class="status-pill err">Unavailable in browser</span>'
+      : '<span class="status-pill idle">Not checked yet</span>';
+    const row = el("div","feed-row");
+    row.innerHTML = '<div class="fbody"><div class="fname">'+esc(f.name)+'</div>'+
+      '<div class="fdesc">'+(f.kind==="greenhouse"?"Greenhouse":"Lever")+" board · key: "+esc(f.key)+(f.builtin?" · built-in":" · added")+'</div></div>'+pill+
+      (f.builtin?"":'<button class="btn btn-ghost btn-sm" data-del="'+i+'">Remove</button>');
+    const del = row.querySelector("[data-del]");
+    if(del) del.addEventListener("click",()=>{ userFeeds.splice(i-BUILTIN_FEEDS.length,1); save(STORE.feeds,userFeeds); renderSyncStatus(); });
+    rows.appendChild(row);
+  });
+  $("#sync-time").textContent = lastSync
+    ? new Date(lastSync).toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"})+" at "+new Date(lastSync).toLocaleTimeString("en-GB")
+    : "Not run yet on this device";
+  const sch = el("div","feed-row");
+  const st = schedStatus||{t:"idle"};
+  const pill = st.t==="ok" ? '<span class="status-pill ok">'+st.n+" scheduled role(s)</span>"
+    : st.t==="err" ? '<span class="status-pill err">Feed fetch failed</span>'
+    : '<span class="status-pill idle">'+(schedUrl?"Saved, not fetched":"Not connected")+'</span>';
+  sch.innerHTML = '<div class="fbody"><div class="fname">Scheduled (cron) feed</div>'+
+    '<div class="fdesc">'+(schedUrl? esc(schedUrl):"Connect a feeds.json URL in the setup panel")+(st.at?" · fetched "+new Date(st.at).toLocaleTimeString("en-GB"):"")+'</div></div>'+pill;
+  rows.appendChild(sch);
+}
+
+function renderSavedLabel(){
+  const btn = $("#job-saved-toggle");
+  btn.textContent = saved.size ? "Saved roles ("+saved.size+")" : "Saved roles only";
+  btn.classList.toggle("active", state.savedOnly);
+}
+
+/* ---------- router ---------- */
+function route(){
+  const h = (location.hash||"#home").slice(1);
+  const valid = ["home","jobs","employers","guide","sync"];
+  const view = valid.includes(h)?h:"home";
+  document.querySelectorAll(".view").forEach(v=>v.classList.toggle("active", v.dataset.view===view));
+  document.querySelectorAll(".nav-links a[data-nav]").forEach(a=>a.classList.toggle("active", a.dataset.nav===view));
+  window.scrollTo({top:0,behavior:"instant"});
+  if(view==="jobs") renderJobs();
+  if(view==="employers") renderEmployers();
+}
+
+/* ---------- events ---------- */
+function bind(){
+  window.addEventListener("hashchange", route);
+
+  $("#home-search-btn").addEventListener("click", doHomeSearch);
+  $("#home-search-input").addEventListener("keydown", e=>{ if(e.key==="Enter") doHomeSearch(); });
+
+  $("#job-search").addEventListener("input", e=>{ state.q=e.target.value; renderJobs(); });
+  $("#job-sector").addEventListener("change", e=>{ state.sector=e.target.value; renderJobs(); });
+  $("#job-sort").addEventListener("change", e=>{ state.sort=e.target.value; renderJobs(); });
+  $("#job-saved-toggle").addEventListener("click", ()=>{ state.savedOnly=!state.savedOnly; renderSavedLabel(); renderJobs(); });
+
+  document.querySelectorAll("#job-type-chips .chip").forEach(chip=>{
+    chip.addEventListener("click",()=>{
+      document.querySelectorAll("#job-type-chips .chip").forEach(c=>c.classList.remove("active"));
+      chip.classList.add("active");
+      state.type=chip.dataset.type; renderJobs();
+    });
+  });
+
+  $("#btn-sync").addEventListener("click", ()=>runSync(false));
+  $("#f-add").addEventListener("click",()=>{
+    const name=$("#f-name").value.trim(), key=$("#f-key").value.trim(), kind=$("#f-kind").value;
+    if(!name||!key){ log("Add connector: both name and board key are required."); return; }
+    if(userFeeds.some(f=>f.key===key)){ log("Connector for "+key+" already exists."); return; }
+    userFeeds.push({name,kind,key,sector:"tech"});
+    save(STORE.feeds,userFeeds); $("#f-name").value=""; $("#f-key").value="";
+    renderSyncStatus(); log("Added connector "+name+" ("+kind+"). Running sync…"); runSync(false);
+  });
+
+  $("#btn-export").addEventListener("click",()=>{
+    const payload = {exportedAt:new Date().toISOString(), jobs:liveJobs.concat(scheduledJobs).concat(importedJobs)};
+    const blob = new Blob([JSON.stringify(payload,null,2)],{type:"application/json"});
+    const a = el("a"); a.href=URL.createObjectURL(blob);
+    a.download="bristol-jobs-"+new Date().toISOString().slice(0,10)+".json"; a.click();
+    URL.revokeObjectURL(a.href); log("Exported "+payload.jobs.length+" listings to JSON.");
+  });
+  $("#file-import").addEventListener("change", e=>{
+    const file=e.target.files[0]; if(!file) return;
+    const reader=new FileReader();
+    reader.onload=()=>{ try{
+        const parsed=JSON.parse(reader.result);
+        const arr=Array.isArray(parsed)?parsed:(parsed.jobs||[]);
+        const valid=arr.filter(j=>j&&j.title&&j.url);
+        importedJobs=valid.map(j=>({id:j.id||("imp-"+Math.random().toString(36).slice(2,9)),
+          title:j.title, company:j.company||"Imported employer", location:j.location||"Bristol",
+          type:TYPE_LABELS[j.type]?j.type:(/intern/i.test(j.title)?"intern":/graduat/i.test(j.title)?"grad":"entry"),
+          sector:j.sector||"public", posted:j.posted||"", url:j.url, sponsor:!!j.sponsor,
+          source:"imported", feed:j.source||"imported board"}));
+        persistJobs();
+        renderJobs(); renderHomeLatest(); renderStats();
+        log("Imported "+importedJobs.length+" listings from "+file.name+".");
+      }catch(err){ log("Import failed: invalid JSON ("+err.message+")."); } };
+    reader.readAsText(file); e.target.value="";
+  });
+
+  $("#sched-save").addEventListener("click", async ()=>{
+    const v=$("#sched-url").value.trim();
+    if(!v){ log("Paste the feeds.json URL first (see setup steps 3–4)."); return; }
+    schedUrl=v; persistSched(); log("Scheduled feed URL saved. Fetching…"); await fetchScheduled();
+  });
+  $("#sched-test").addEventListener("click", async ()=>{
+    const v=$("#sched-url").value.trim();
+    if(!v && !schedUrl){ log("Enter a feeds.json URL to test."); return; }
+    const savedUrl=schedUrl, savedStatus=schedStatus;
+    schedUrl=v||savedUrl;
+    await fetchScheduled(false);
+    if(v && savedUrl){ // keep the previously saved record; the panel above shows the test result
+      save(STORE.sched,{url:savedUrl,status:savedStatus});
+      log("Test result shown above; saved URL unchanged. Press Connect feed to keep the tested source.");
+    }
+  });
+  $("#sched-clear").addEventListener("click", ()=>{
+    schedUrl=""; schedStatus={t:"idle"}; scheduledJobs=[];
+    persistJobs(); persistSched(); $("#sched-url").value="";
+    renderJobs(); renderHomeLatest(); renderStats(); renderSyncStatus(); renderSchedStatus();
+    log("Scheduled feed removed from this browser.");
+  });
+  document.querySelectorAll(".code-copy").forEach(btn=>{
+    btn.addEventListener("click", async ()=>{
+      const pre=document.getElementById(btn.dataset.copy); if(!pre) return;
+      const text=pre.textContent;
+      try{ await navigator.clipboard.writeText(text); }
+      catch(e){ const ta=document.createElement("textarea"); ta.value=text; document.body.appendChild(ta); ta.select(); document.execCommand("copy"); ta.remove(); }
+      btn.textContent="Copied"; setTimeout(()=>btn.textContent="Copy",1600);
+    });
+  });
+}
+/* ================= FIT CHECKER ================= */
+const QZ_PROFILE=[
+ {key:"level",legend:"What is your current study status?",options:[
+  {v:"y12",t:"First or second year of an undergraduate degree"},
+  {v:"fy",t:"Final year of an undergraduate degree"},
+  {v:"msc",t:"Master's student"},
+  {v:"phd",t:"PhD researcher"},
+  {v:"recent",t:"Recently finished my course (Graduate visa or awaiting results)"},
+  {v:"other",t:"Other / not currently studying"}]},
+ {key:"rights",legend:"What is your work immigration status?",options:[
+  {v:"student",t:"Student visa (term-time hour limit applies)"},
+  {v:"gradvisa",t:"Graduate visa (full-time work allowed)"},
+  {v:"citizen",t:"UK citizen or settled status"},
+  {v:"sponsor",t:"I would need visa sponsorship for this role"},
+  {v:"unsure",t:"Not sure yet"}]},
+ {key:"exp",legend:"Relevant experience (university projects count at project level)",options:[
+  {v:"none",t:"None yet"},
+  {v:"project",t:"A university project, volunteer role or personal project"},
+  {v:"lt6",t:"Under 6 months of casual or part-time work"},
+  {v:"m612",t:"6–12 months of related work"},
+  {v:"y12",t:"1–2 years"},
+  {v:"y2p",t:"2+ years"}]},
+ {key:"commute",legend:"Location you can realistically reach",options:[
+  {v:"bristol",t:"Bristol city centre and campus areas"},
+  {v:"filton",t:"Filton / north Bristol aerospace sites"},
+  {v:"both",t:"Both city centre and Filton"},
+  {v:"remote",t:"Remote or hybrid only"}]},
+ {key:"avail",legend:"When you can take up work",options:[
+  {v:"termtime",t:"Up to 20 hours per week during term time"},
+  {v:"vac",t:"Full-time during official vacations"},
+  {v:"placement",t:"A 9–12 month placement year"},
+  {v:"gradstart",t:"Ready for a graduate start next year"},
+  {v:"flex",t:"Flexible shifts as the employer needs"}]}
+];
+const LEVEL_SCORE={
+ grad:{fy:25,msc:25,phd:20,recent:25,y12:10,other:8},
+ intern:{msc:22,y12:22,fy:18,phd:18,recent:8,other:10},
+ placement:{y12:25,fy:22,msc:12,phd:10,recent:4,other:10},
+ part:{y12:15,fy:15,msc:15,phd:15,recent:10,other:10},
+ entry:{msc:22,fy:20,recent:20,phd:20,y12:12,other:8},
+ experienced:{phd:18,msc:16,recent:12,fy:8,y12:6,other:8}};
+const RIGHTS_SCORE={
+ part:{student:18,gradvisa:20,citizen:20,sponsor:10,unsure:8},
+ intern:{student:18,gradvisa:18,citizen:20,sponsor:10,unsure:8},
+ placement:{student:17,gradvisa:15,citizen:18,sponsor:10,unsure:8},
+ grad:{student:12,gradvisa:20,citizen:20,sponsor:10,unsure:8},
+ entry:{student:15,gradvisa:20,citizen:20,sponsor:11,unsure:8},
+ experienced:{student:10,gradvisa:18,citizen:20,sponsor:12,unsure:9}};
+const EXP_SCORE={none:6,project:12,lt6:16,m612:20,y12:23,y2p:25};
+const EXP_SENIOR={none:3,project:7,lt6:10,m612:15,y12:21,y2p:25};
+const COMMUTE_SCORE={bristol:15,filton:13,both:15,remote:10};
+const AVAIL_SCORE={
+ part:{termtime:15,flex:13,vac:10,gradstart:10,placement:4},
+ intern:{vac:14,termtime:12,flex:12,placement:10,gradstart:8},
+ placement:{placement:15,flex:8,termtime:8,vac:8,gradstart:6},
+ grad:{gradstart:15,vac:10,flex:10,termtime:8,placement:8},
+ entry:{gradstart:13,flex:12,vac:10,termtime:10,placement:8},
+ experienced:{flex:12,gradstart:12,vac:8,termtime:6,placement:6}};
+
+const SKILL_BANK={
+ aerospace:[
+  {id:"cad",label:"CAD modelling (Onshape, SolidWorks or CATIA)",suggest:{t:"Free CAD fundamentals — Onshape Learning Center",d:"Complete two or three beginner lessons and model one small mechanical part; list it as a CV project."},kw:["cad","solidworks","catia","onshape","mechanical design"]},
+  {id:"matlab",label:"MATLAB / numerical modelling",suggest:{t:"MATLAB Onramp (free MathWorks training)",d:"The short Onramp certificate shows scripts, plots and basic simulations."},kw:["matlab","simulink","simulation"]},
+  {id:"python",label:"Python for data and automation",suggest:{t:"Python for Everybody (Coursera, free to audit)",d:"Build one small data-cleaning script and put it on GitHub."},kw:["python","scripting"]},
+  {id:"mech",label:"Mechanics, structures and materials basics",suggest:{t:"Review core mechanics modules; explain one project in an interview",d:"Be ready to discuss loads, materials and components from your coursework."},kw:["mechanic","structures","materials","stress","aerodynamics"]},
+  {id:"pm",label:"Project management and teamwork basics",suggest:{t:"Google Project Management Certificate (Coursera; financial aid available)",d:"Pair the certificate with one society or team project showing planning."},kw:["project management","team"]}],
+ tech:[
+  {id:"python",label:"Python programming",suggest:{t:"Python for Everybody (Coursera, free to audit)",d:"Finish the first three modules and push two small scripts to GitHub."},kw:["python","backend","software engineer"]},
+  {id:"js",label:"JavaScript / TypeScript for web UIs",suggest:{t:"freeCodeCamp Responsive Web Design (free)",d:"Build one small responsive page and link it in your CV."},kw:["javascript","typescript","frontend","react","web"]},
+  {id:"sql",label:"SQL databases (SELECT, joins, grouping)",suggest:{t:"SQLBolt and freeCodeCamp SQL lessons (free)",d:"Practise 15 queries; keep a note of what each query solved."},kw:["sql","database","data analyst"]},
+  {id:"git",label:"Git and GitHub collaboration",suggest:{t:"GitHub Skills ‘Introduction to GitHub’ (free)",d:"Make at least five public commits so reviewers can see your work."},kw:["git","github","version control"]},
+  {id:"cloud",label:"Cloud basics (AWS, Azure or GCP)",suggest:{t:"AWS Cloud Practitioner Essentials (free course; optional exam)",d:"A practitioner certificate suits student applications without deep experience."},kw:["aws","azure","gcp","cloud","kubernetes","docker","devops"]},
+  {id:"figma",label:"UI/UX design basics (Figma)",suggest:{t:"Google UX Design Certificate (Coursera; financial aid)",d:"Include one case study with a problem, wireframes and a final screen."},kw:["figma","ux","ui","design"]}],
+ finance:[
+  {id:"excel",label:"Advanced Excel (formulas, pivot tables, charts)",suggest:{t:"Excel Skills for Business (Coursera)",d:"Practise a pivot-table exercise on sample data and note it under skills."},kw:["excel","spreadsheet","pivot"]},
+  {id:"markets",label:"Financial markets and products awareness",suggest:{t:"Bloomberg Market Concepts (often free via university libraries)",d:"Covers equities, bonds, currencies and market drivers; cite the completion certificate."},kw:["market","investment","equity","compliance","finance"]},
+  {id:"data",label:"Data analysis and attention to detail",suggest:{t:"Google Data Analytics Certificate (Coursera; financial aid)",d:"Use the capstone dataset as a portfolio example."},kw:["data","analysis","reporting"]},
+  {id:"crm",label:"CRM / customer records and compliance awareness",suggest:{t:"HubSpot free CRM training (academy.hubspot.com)",d:"Short free modules show how customer records are handled correctly."},kw:["crm","customer","operations","compliance"]}],
+ creative:[
+  {id:"adobe",label:"Adobe Creative Suite (Photoshop, Illustrator, After Effects)",suggest:{t:"Adobe official tutorial paths and free Express projects",d:"Finish three finished pieces: a poster, a short reel and an illustration."},kw:["photoshop","illustrator","after effects","adobe","motion"]},
+  {id:"portfolio",label:"Organised portfolio of finished work",suggest:{t:"Behance or a simple free portfolio site",d:"Each piece needs a one-line brief, your role and the tools used."},kw:["portfolio","showreel","reel"]},
+  {id:"video",label:"Video editing and post-production basics",suggest:{t:"DaVinci Resolve or CapCut free tutorial series",d:"Edit one 60-second local story about campus or a Bristol business."},kw:["video","editing","production","post-production"]},
+  {id:"research",label:"Research, scripting and idea development",suggest:{t:"BBC Academy and BFI Film Academy free resources",d:"Practise a two-minute treatment idea for a Bristol-themed short film."},kw:["script","research","writing","content"]}],
+ public:[
+  {id:"nhsvalues",label:"Public-service values (compassion, respect, quality)",suggest:{t:"NHS Health Careers free ‘Working in the NHS’ introduction",d:"Prepare one example showing teamwork and caring responsibility."},kw:["nhs","nursing","healthcare","patient"]},
+  {id:"ms",label:"Microsoft Office (Word, Outlook, data entry)",suggest:{t:"Microsoft Learn free Office training paths",d:"Practise formatting a letter and a simple spreadsheet table."},kw:["office","admin","administrative","data entry"]},
+  {id:"comm",label:"Clear written and spoken communication",suggest:{t:"Your university's free academic-writing or speaking workshop",d:"Use the workshop to polish one application answer and one interview example."},kw:["communication","teaching","support"]},
+  {id:"safeguard",label:"Safeguarding and customer-protection awareness",suggest:{t:"Free safeguarding awareness module via your university or NHS trust",d:"A short awareness certificate supports roles with patients, children or customers."},kw:["safeguarding","care","support worker"]}],
+ retail:[
+  {id:"cust",label:"Customer service experience or examples",suggest:{t:"Volunteer at a student event, shop or sports club",d:"One term of volunteer work gives a reference and a concrete example to talk about."},kw:["customer","retail","sales","hospitality","bar","chef","waiter"]},
+  {id:"team",label:"Teamwork and reliability evidence",suggest:{t:"Join a society committee or sports team",d:"Committee roles evidence reliability, communication and shift coverage."},kw:["team","colleague","staff"]},
+  {id:"cash",label:"Till / cash-handling awareness",suggest:{t:"Review basic money-handling basics before interview",d:"Emphasise any responsibility for money, stock or keys in previous roles."},kw:["cash","till","stock","warehouse"]},
+  {id:"tills",label:"Till sale, cash-up and refund procedure",suggest:{t:"Practise on a society shop till or free retail e-training module",d:"Be ready to explain how you would report a cash discrepancy honestly and follow the supervisor's process."},kw:["till","cashier","checkout","refund","cash up"]},
+  {id:"visual",label:"Stock rotation (FIFO) and shelf standards",suggest:{t:"Help with a charity-shop or society-stockroom shift",d:"Explain nearest best-before date at the front, facing shelves and reporting damaged stock."},kw:["stock","merchandising","shelf","fifo","replenishment","stockroom"]},
+  {id:"flex",label:"Flexible availability (evenings, weekends, vacations)",suggest:{t:"State your real weekly availability on the CV",d:"Retail and hospitality shortlist candidates who can cover peak shifts."},kw:["part-time","weekend","shift","vacation"]}],
+ hospitality:[
+  {id:"foodhyg",label:"Level 2 Food Hygiene certificate (catering)",suggest:{t:"Complete a recognised Level 2 Food Hygiene for Catering course online",d:"Learn handwashing, fridge temperatures, cross-contamination and the 14 allergen groups; bring the PDF to interviews."},kw:["food","hygiene","chef","kitchen","barista","catering","allergen","food safety"]},
+  {id:"barista",label:"Coffee and barista basics",suggest:{t:"Free barista basics tutorials plus a volunteer shift at a student café",d:"Practise espresso extraction, milk texturing and order flow; list the café and duties on your CV."},kw:["barista","coffee","cafe","espresso","latte"]},
+  {id:"service",label:"Customer service and difficult-guest examples",suggest:{t:"Volunteer at a Freshers' Fair, society event or charity front desk",d:"Prepare one STAR example: situation, task, action, result for an upset or waiting customer."},kw:["customer","service","host","waiting","restaurant","front of house","guest"]},
+  {id:"shifts",label:"Reliable shift availability with travel plan",suggest:{t:"Build a weekly availability grid around your timetable",d:"Employers shortlist candidates who can cover evenings, weekends and vacation blocks; state bus time to the venue."},kw:["shift","weekend","flexible","part-time","availability","rota"]},
+  {id:"alcohol",label:"Responsible alcohol service awareness (Challenge 21 / ID checks)",suggest:{t:"Review UK venue age-check and refusal-guidance principles",d:"Know accepted ID types, polite refusal wording and when to call a duty manager; venues usually repeat this at induction."},kw:["bar","alcohol","licence","pub","shot","drinks"]}],
+ warehouse:[
+  {id:"manual",label:"Manual handling and safe lifting",suggest:{t:"Complete a free manual-handling awareness module",d:"Learn the lifting chain, load testing, when to use a trolley or ask for a team lift; cite the certificate in the application."},kw:["manual handling","lifting","warehouse","operative","load"]},
+  {id:"picking",label:"Picking, packing and scanner (RF gun) basics",suggest:{t:"Practise the pick-cycle concept: location code, quantity, scan, label, pack",d:"Use any inventory, lab-stock or stocktaking example to show accuracy with repeated small tasks."},kw:["picking","picker","scanner","sortation","packing","pick","pack"]},
+  {id:"safety",label:"Warehouse safety: PPE, COSHH, fire exits, hazards",suggest:{t:"Free workplace-safety and COSHH awareness module",d:"Know hi-vis and boots expectations, pedestrian walkways, pallet-truck rules and why you report near-misses."},kw:["safety","ppe","coshh","forklift","pallet","hi-vis","fire"]},
+  {id:"attend",label:"Attendance reliability and shift stamina",suggest:{t:"Keep a record of any committed regular shifts or volunteering",d:"Depot leaders hire on attendance and accuracy more than qualifications; state your earliest and latest feasible shift."},kw:["shift","attendance","stock","inventory","reliability","rota"]}],
+ care:[
+  {id:"carecert",label:"Care Certificate introduction (Standards 1–3)",suggest:{t:"Work through free Care Certificate introductory materials (Skills for Health / NHS Careers)",d:"Covers dignity, privacy, communication, duty of care and working with others; list completed standards on your CV."},kw:["care","support worker","care assistant","social care","dignity"]},
+  {id:"infection",label:"Infection prevention and hand hygiene",suggest:{t:"Free NHS / public-health infection-control awareness module",d:"Practise the six handwashing steps, glove and apron use, and reporting of spills or outbreaks."},kw:["infection","hygiene","patient","nhs","clinical","handwashing"]},
+  {id:"commcare",label:"Empathetic communication and professional boundaries",suggest:{t:"Prepare two supporting examples from volunteering, family care or peer mentoring",d:"Show listening, privacy and knowing when to escalate to a senior; keep examples factual and respectful of confidentiality."},kw:["communication","compassion","patient","dignity","empathy"]},
+  {id:"safeguard",label:"Safeguarding adults awareness (Level 1)",suggest:{t:"Free local-authority or university safeguarding adults awareness module",d:"Recognise signs of risk and follow the correct reporting route; never promise to keep a concern secret."},kw:["safeguarding","vulnerable","protection","abuse","report"]},
+  {id:"admincare",label:"Ward admin, records and polite phone manner",suggest:{t:"Microsoft Learn free Office and email-training modules",d:"Reception and ward-clerk roles need neat records, basic typing and clear phone communication."},kw:["admin","reception","records","office","clerk"]}],
+ cleaning:[
+  {id:"coshh",label:"COSHH and cleaning-chemical safety",suggest:{t:"Complete a free COSHH awareness module (labels, dilution, PPE, ventilation, storage)",d:"Cleaning adverts reference chemicals; explain on the form that you read labels and never mix products."},kw:["coshh","chemical","cleaning","housekeeping","dilution"]},
+  {id:"cleanstd",label:"Cleaning standards and task order (top-to-bottom, dry-to-wet)",suggest:{t:"Practise a cleaning checklist in a volunteer venue or student house-share",d:"Explain waste segregation, bin change frequency, cloth colour coding and reporting broken equipment."},kw:["cleaner","housekeeper","domestic","portering","cleaning checklist"]},
+  {id:"early",label:"Early-shift reliability and mobility",suggest:{t:"Map bus routes to the site and confirm you can stand for a full shift",d:"Many cleaning contracts start before 7am; employers ask first about transport and punctuality."},kw:["shift","early","morning","attendance","rota"]},
+  {id:"ppemh",label:"PPE and manual handling for facilities roles",suggest:{t:"Combine a free PPE-awareness module with manual-handling basics",d:"Mops, vacuums, waste sacks and bed changes require safe posture; show you are comfortable with routine physical tasks."},kw:["ppe","manual","facilities","estates","vacuum","waste"]}]
+};
+const UNIVERSAL_SKILLS=[
+ {id:"cv",label:"A tailored one-page UK CV built around this advert",suggest:{t:"Rewrite the CV around the advert keywords",d:"Mirror words from the job title and description; use short achievement bullets; book a free review with your university careers service."}},
+ {id:"right",label:"Right-to-work share code ready for the employer check",suggest:{t:"Generate a share code in your UKVI account before applying",d:"Codes last 90 days; the employer verifies it online and notes your permitted weekly hours."}}
+];
+
+/* ================= EXAM BANK: objective (mcq), diagram (pic), written =================
+   Universal questions appear for every role; Q_SEC adds sector-specific technical items.
+   Written questions are self-marked against a model answer key (0 / half / full). */
+const Q_MCQ=[
+ {id:"m1",q:"On a Student visa during term time (degree level), what is the maximum paid work hours in any Monday–Sunday week?",o:["10 hours","20 hours","35 hours","No weekly limit"],a:1,why:"Degree-level term-time limit is 20 hours per week, counted across every job combined."},
+ {id:"m2",q:"Which paid arrangement is normally prohibited on a Student visa?",o:["Part-time employed café shift on PAYE","Self-employed parcel courier under your own contract","University Unitemps casual role","NHS bank hourly employed shift"],a:1,why:"Self-employment, freelancing and gig contracts are not allowed; employed PAYE shifts are."},
+ {id:"m3",q:"Before your first shift the employer runs a right-to-work check. What do you generate from your UKVI account?",o:["A National Insurance card","A share code to prove your right to work","A bank statement","A TUPE transfer form"],a:1,why:"The share code lets the employer view your immigration status online; the NI number is applied for after the job offer."},
+ {id:"m4",q:"From 1 April 2026 the National Living Wage applies to workers aged…",o:["18 and over","21 and over","16 and over","25 and over"],a:1,why:"The National Living Wage is for 21+; 18–20-year-olds receive the National Minimum Wage rate; verify current rates on GOV.UK."},
+ {id:"m5",q:"In a food role, after handling raw meat you should…",o:["Wipe hands on your apron and continue","Wash hands with soap and warm water before touching ready-to-eat food","Only wash hands at the end of the shift","Use the same knife for raw and cooked items"],a:1,why:"Raw-to-ready-to-eat separation and hand hygiene are core Level 2 food-hygiene rules."},
+ {id:"m6",q:"A customer complains that their order is wrong after a long wait. The best first response is…",o:["Blame the kitchen immediately","Listen, apologise sincerely, offer a quick fix and tell the supervisor","Ignore them until they leave","Argue about what they originally ordered"],a:1,why:"Acknowledge, resolve within your authority and escalate; record facts afterwards."},
+ {id:"m7",q:"Your till at the end of a shift is slightly short. You should…",o:["Cover the difference from your own money quietly","Record it and tell the supervisor following store procedure","Alter yesterday's entries","Never mention it to anyone"],a:1,why:"Honest reporting follows policy; altering records is a serious disciplinary offence."},
+ {id:"m8",q:"In a warehouse, a pedestrian should…",o:["Take the shortest route across racks","Stay in marked walkways, follow hi-vis/PPE rules and watch forklifts","Run with a heavy load to save time","Remove hi-vis while crossing the loading yard"],a:1,why:"Pedestrian segregation and PPE prevent struck-by incidents; equipment routes are separate from walkways."},
+ {id:"m9",q:"The safest way to lift a heavy box from the floor is…",o:["Bend the back and pull up quickly","Keep the load close, bend the knees, lift with the legs and avoid twisting","Twist at the waist while setting the box down","Lift alone regardless of weight"],a:1,why:"Manual handling: stable base, load close, straight back, leg power; use trolleys or team lifts for heavy items."},
+ {id:"m10",q:"Supporting a service user who needs help washing, the key principle is…",o:["Do everything for them as fast as possible","Promote dignity, privacy, choice and maximum independence","Discuss their care with others in the room","Skip privacy curtains to save time"],a:1,why:"Care values: privacy, dignity, personal choice and supporting independence rather than doing everything for someone."},
+ {id:"m11",q:"You hear a colleague speaking harshly to a vulnerable service user. You should…",o:["Join in to fit in","Note what you saw and report it through the safeguarding route or named manager","Post about it on social media","Wait several months before mentioning it"],a:1,why:"Concerns go through the official safeguarding route with factual records; never disclose the person's details publicly."},
+ {id:"m12",q:"Your bus is delayed and you will be late for a retail shift. You should…",o:["Message the manager as early as possible with your new estimated arrival","Wait until you arrive to explain","Cancel the shift without notice","Skip your break later without telling anyone"],a:1,why:"Early notice protects the rota; reliable communication is what earns casual workers more shifts."}
+];
+const Q_PIC=[
+ {id:"p1",q:"The chart records one student's paid hours across the week. What is the correct conclusion?",
+  svg:`<svg viewBox="0 0 220 124" width="220" height="124" role="img" aria-label="Weekly hours bar chart">
+  <line x1="24" y1="98" x2="212" y2="98" stroke="#CFC7B5" stroke-width="1"/>
+  ${[4,3,4,3,4,5,3].map((v,i)=>{const h=v*7,x=32+i*26;return `<rect x="${x}" y="${98-h}" width="14" height="${h}" rx="2" fill="${i===5?'#C2452F':'#1F6F6B'}"/><text x="${x+7}" y="${112}" font-size="8.5" text-anchor="middle" fill="#6E7889">${["M","T","W","T","F","S","S"][i]}</text><text x="${x+7}" y="${94-h-3}" font-size="8.5" text-anchor="middle" fill="#16233A">${v}</text>`}).join("")}
+  <text x="118" y="18" font-size="10" text-anchor="middle" fill="#C2452F" font-weight="700">Total = 26 hours</text></svg>`,
+  o:["Within the 20-hour weekly cap","Over the 20-hour weekly cap and must be reduced","Only weekend hours count toward the cap","The cap applies per calendar month"],a:1,why:"4+3+4+3+4+5+3 = 26 hours in one Monday–Sunday week, over the 20-hour term-time limit."},
+ {id:"p2",q:"The hand-washing flow shown has five stages. Which stage comes immediately after wetting hands with warm water?",
+  svg:`<svg viewBox="0 0 220 92" width="220" height="92" role="img" aria-label="Five handwashing steps">
+  ${["1 Wet","2 Soap","3 Scrub","4 Rinse","5 Dry"].map((s,i)=>{const x=8+i*42;return `<circle cx="${x+14}" cy="42" r="15" fill="#E4F1EF" stroke="#1F6F6B"/><text x="${x+14}" y="40" font-size="9" text-anchor="middle" fill="#16233A" font-weight="700">${i+1}</text><text x="${x+14}" y="66" font-size="8.5" text-anchor="middle" fill="#46536B">${s.split(" ")[1]}</text>`}).join("")}
+  ${[0,1,2,3].map(i=>`<path d="M${28+i*42} 42 H${38+i*42}" stroke="#9A7420" stroke-width="1.5" marker-end="none"/>`).join("")}</svg>`,
+  o:["Switch off the taps and leave","Apply soap and scrub palms, fingers, thumbs and wrists","Put on rubber gloves","Serve the waiting customer"],a:1,why:"After wetting, soap and thorough scrubbing follow before rinsing and drying."},
+ {id:"p3",q:"This diamond symbol on a cleaning chemical label means…",
+  svg:`<svg viewBox="0 0 220 110" width="220" height="110" role="img" aria-label="Health hazard symbol">
+  <rect x="92" y="18" width="36" height="36" transform="rotate(45 110 36)" fill="#fff" stroke="#C2452F" stroke-width="3"/>
+  <text x="110" y="42" font-size="24" text-anchor="middle" fill="#C2452F" font-weight="700">!</text>
+  <text x="110" y="86" font-size="10" text-anchor="middle" fill="#46536B">Health hazard (exclamation mark)</text></svg>`,
+  o:["The product is fully biodegradable","Potential health hazard: read the label, use PPE and keep the room ventilated","The product must be stored frozen","It is food-grade and safe to taste"],a:1,why:"The exclamation-mark diamond signals irritant/health effects; follow the label, gloves and dilution guidance."},
+ {id:"p4",q:"A customer wants to pay by debit card at this till screen. Which button should the cashier select before taking payment?",
+  svg:`<svg viewBox="0 0 220 120" width="220" height="120" role="img" aria-label="Till screen buttons">
+  <rect x="46" y="14" width="128" height="92" rx="8" fill="#fff" stroke="#CFC7B5"/>
+  ${["Refund","Card","Cash","Total"].map((b,i)=>{const x=56+(i%2)*54,y=24+Math.floor(i/2)*38;return `<rect x="${x}" y="${y}" width="46" height="28" rx="6" fill="${b==="Card"?"#E4F1EF":"#F4F1EA"}" stroke="${b==="Card"?"#1F6F6B":"#CFC7B5"}"/><text x="${x+23}" y="${y+17}" font-size="9.5" text-anchor="middle" fill="#16233A">${b}</text>`}).join("")}</svg>`,
+  o:["Refund","Card","Cash","Total"],a:1,why:"Card payment is selected before tapping or inserting the card; refunds follow a separate authorised process."},
+ {id:"p5",q:"A warehouse pick list shows location A-12-04. In this shelf schematic, where do you look?",
+  svg:`<svg viewBox="0 0 220 116" width="220" height="116" role="img" aria-label="Shelf location labels">
+  <line x1="30" y1="96" x2="196" y2="96" stroke="#6E7889" stroke-width="3"/>
+  ${["01","02","03","04"].map((n,i)=>{const x=40+i*38;return `<rect x="${x}" y="56" width="30" height="34" rx="3" fill="${n==="04"?"#F6ECD6":"#F4F1EA"}" stroke="${n==="04"?"#9A7420":"#CFC7B5"}"/><text x="${x+15}" y="76" font-size="9" text-anchor="middle" fill="#16233A">A-12-${n}</text>`}).join("")}
+  <text x="113" y="34" font-size="10" text-anchor="middle" fill="#46536B">Section A-12 · shelf positions 01–04</text></svg>`,
+  o:["Row A, section 12, shelf position 04","Office desk 12, drawer 4","Car-park bay A12","Delivery van number 4"],a:0,why:"Location codes read zone–aisle/section–position, so A-12-04 is the fourth position on section A-12."},
+ {id:"p6",q:"The green running-man sign at a workplace exit means…",
+  svg:`<svg viewBox="0 0 220 96" width="220" height="96" role="img" aria-label="Emergency exit sign">
+  <rect x="56" y="20" width="108" height="52" rx="8" fill="#2E7D4F"/>
+  <circle cx="84" cy="34" r="5" fill="#fff"/>
+  <path d="M82 40l10 6-4 12M84 42l-8 8M92 46l12 2" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M126 46h22m-6-6 6 6-6 6" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="110" y="88" font-size="9.5" text-anchor="middle" fill="#46536B">Green emergency-exit / escape-route marker</text></svg>`,
+  o:["Café seating area","Emergency exit showing the escape-route direction","Staff-only storage room","Cash office"],a:1,why:"Green running-man and arrow signs mark exits and escape routes; keep them clear and know the assembly point."},
+ {id:"p7",q:"Using FIFO stock rotation, where should the product with the shortest date be placed?",
+  svg:`<svg viewBox="0 0 220 108" width="220" height="108" role="img" aria-label="Shelf stock rotation diagram">
+  <line x1="34" y1="86" x2="188" y2="86" stroke="#6E7889" stroke-width="3"/>
+  <rect x="52" y="48" width="34" height="34" rx="4" fill="#F6ECD6" stroke="#9A7420"/><text x="69" y="63" font-size="8" text-anchor="middle" fill="#9A7420">Shortest</text><text x="69" y="74" font-size="8" text-anchor="middle" fill="#9A7420">date · front</text>
+  <rect x="96" y="48" width="34" height="34" rx="4" fill="#E9EDF3" stroke="#35466B"/><text x="113" y="63" font-size="8" text-anchor="middle" fill="#35466B">Later</text><text x="113" y="74" font-size="8" text-anchor="middle" fill="#35466B">date · back</text>
+  <text x="111" y="28" font-size="10" text-anchor="middle" fill="#46536B">Customer side →</text></svg>`,
+  o:["At the front, so it sells first","At the back, hidden from customers","On the floor under the shelf","In the freezer regardless of product"],a:0,why:"First In First Out: earliest dates go forward and are checked and sold before newer stock."},
+ {id:"p8",q:"The shift handover sheet shown is missing which essential column for a safe handover?",
+  svg:`<svg viewBox="0 0 220 116" width="220" height="116" role="img" aria-label="Handover sheet grid">
+  <rect x="28" y="18" width="164" height="76" fill="#fff" stroke="#CFC7B5"/>
+  ${[0,1,2,3].map(i=>`<line x1="${28+i*41}" y1="18" x2="${28+i*41}" y2="94" stroke="#E2DCCF"/>`).join("")}
+  <line x1="28" y1="42" x2="192" y2="42" stroke="#E2DCCF"/>
+  <text x="48" y="34" font-size="8.5" text-anchor="middle" fill="#46536B">Person</text>
+  <text x="89" y="34" font-size="8.5" text-anchor="middle" fill="#46536B">Issue</text>
+  <text x="130" y="34" font-size="8.5" text-anchor="middle" fill="#46536B">Done?</text>
+  <text x="171" y="34" font-size="8.5" text-anchor="middle" fill="#C2452F">Follow-up · by when?</text>
+  <rect x="151" y="44" width="38" height="48" fill="#F9E9E5" stroke="#C2452F" stroke-dasharray="4 3"/>
+  </svg>`,
+  o:["What was done and who follows up, with a time/date","The staff member's lunch preference","The building's construction year","A photo of the car park"],a:0,why:"A handover needs actions, owners and deadlines; otherwise issues are lost between shifts."}
+];
+const Q_WRITTEN=[
+ {id:"w1",q:"Explain in your own words the 20-hour Student visa rule, and why two part-time jobs add together.",model:"Degree-level term-time work is capped at 20 hours per Monday–Sunday week across all employers; full-time work is allowed only in official university vacations; self-employment and gig work are prohibited.",
+  points:["20 hours/week in term time at degree level (10 hours below degree level)","Counted across every job combined; no averaging across weeks","Full-time only in official vacations; no freelance/self-employed work"]},
+ {id:"w2",q:"A café shift is busy and a customer has waited a long time. Write the short words you would say and the action you would take.",model:"A calm apology, a clear next step with a realistic time, and escalation to the supervisor when needed.",
+  points:["Acknowledge and apologise for the wait by name if possible","State what you will do and when (remake, check with kitchen, offer a drink)","Escalate beyond your authority; keep tone calm and polite"]},
+ {id:"w3",q:"Why should this employer hire you for this part-time role? Give two concrete strengths with evidence.",model:"Two evidence-backed strengths tied to the advert, rather than generic adjectives.",
+  points:["One reliability example: regular shift, volunteering, committee or course attendance","One customer, team or practical-task example with a result","References examples to words in the job advert"]},
+ {id:"w4",q:"Describe how you would follow food-hygiene basics during a café or kitchen shift.",model:"Hand hygiene, contamination control, temperature and date checks, and clean-as-you-go habits.",
+  points:["Wash hands at key moments; cover cuts; clean uniform and jewellery rules","Separate raw and ready-to-eat foods; check fridge temperatures and date labels","Report spills, pests or faults; keep surfaces and equipment clean between tasks"]},
+ {id:"w5",q:"You notice a small cash discrepancy at the till. What do you record, and whom do you tell?",model:"A factual note following procedure, reported promptly to the supervisor; no personal cover-up or record changes.",
+  points:["Record time, till number, expected vs counted amounts, no guesses","Tell the supervisor using the store's cash-up procedure","Never cover a shortfall personally or alter sales records"]},
+ {id:"w6",q:"List three safety habits you would follow during a warehouse shift, from arrival to finish.",model:"PPE, safe movement and lifting, hazard reporting and clear exit routes.",
+  points:["Correct footwear/hi-vis; stay in walkways; watch moving equipment","Lift with legs, load close; use trolleys; no running","Report hazards and near-misses; keep aisles clear; know exits and assembly point"]},
+ {id:"w7",q:"For a care or support role, explain dignity and privacy through one practical example.",model:"Choice, privacy, modesty and independence, with escalation when needed.",
+  points:["Knock, explain what you are doing, offer choices and use the person's name","Maintain modesty (curtains, clothing) and support what they can do themselves","Escalate pain, distress or safeguarding concerns; keep records confidential"]},
+ {id:"w8",q:"A cleaning contract starts at 6:30am at a site 30 minutes by bus. What do you prepare before day one?",model:"Reliable travel, suitable clothing/PPE, and questions for the supervisor.",
+  points:["Plan the earliest bus and a backup route; aim to arrive about 10 minutes early","Wear practical shoes and clothing; ask about PPE, lockers and breaks","Read the advertised task list; prepare questions about products and keyholders"]},
+ {id:"w9",q:"What does good teamwork look like during a peak retail or restaurant shift?",model:"Clear communication, helping the flow, staying polite and a factual handover.",
+  points:["Communicate problems early; help the next station without being asked","Share breaks fairly and follow the shift leader's priorities","Stay polite under pressure; hand over facts (stock issues, pending tasks) at shift end"]},
+ {id:"w10",q:"Which documents and checks must be sorted before starting any paid UK job?",model:"Right-to-work evidence, NI setup, bank account and employer onboarding forms.",
+  points:["Right-to-work share code from your UKVI account plus passport/eVisa","Apply for a National Insurance number (you can start before it arrives)","UK bank account, HMRC starter checklist, proof of address; DBS check where the role asks"]}
+];
+/* Sector-specific technical add-on: one objective, one written, one diagram per sector */
+const Q_SEC={
+ hospitality:[
+  {type:"mcq",id:"s-h1",q:"A customer declares a nut allergy before ordering. The correct staff action is…",o:["Recommend the dish with the most sauce","Check the dish's allergen information chart and tell the supervisor/chef before confirming","Say 'nuts are rare here' and take the order","Give the same meal as the table next to them"],a:1,why:"Allergen orders use the ingredient/allergen matrix and chef confirmation; never guess."},
+  {type:"written",id:"s-h2",q:"Which allergens and dietary requests would you check before suggesting a dish to a new customer?",model:"Ask directly, use the allergen matrix, flag cross-contact, and involve the chef for uncertainties.",points:["Ask about allergies and preferences (nuts, dairy, gluten, vegan, halal)","Use the printed allergen information; never rely on memory","Flag cross-contact risks; pass uncertainty to chef/manager before promising"]},
+  {type:"pic",id:"s-h3",q:"On this dish allergen chart, which symbol must you check when a customer says they are allergic to nuts?",
+   svg:`<svg viewBox="0 0 220 104" width="220" height="104" role="img" aria-label="Allergen icons row">
+   ${["Gluten","Dairy","Nuts","Soya"].map((n,i)=>{const x=18+i*48;const fill=i===2?"#F9E9E5":"#F4F1EA";const stroke=i===2?"#C2452F":"#CFC7B5";return `<circle cx="${x+18}" cy="40" r="17" fill="${fill}" stroke="${stroke}"/><text x="${x+18}" y="44" font-size="11" text-anchor="middle" fill="#16233A">${["G","D","N","S"][i]}</text><text x="${x+18}" y="74" font-size="8.5" text-anchor="middle" fill="#46536B">${n}</text>`}).join("")}</svg>`,
+   o:["G (Gluten)","D (Dairy)","N (Nuts)","S (Soya)"],a:2,why:"The nut icon is the one to confirm against the dish before advising the customer."}],
+ retail:[
+  {type:"mcq",id:"s-r1",q:"A customer asks where a product is while you are restocking shelves. The best response is…",o:["Keep working without looking up","Acknowledge them, point clearly or lead to the aisle, then return to the task","Tell them to ask someone else","Leave the stock unsupervised for the whole shift"],a:1,why:"A quick, helpful answer preserves both service and your task; note anything out of stock for ordering."},
+  {type:"written",id:"s-r2",q:"How would you keep the shop floor safe and present during a busy Saturday?",model:"Facing shelves, hazard control, queue flow and customer greetings.",points:["Fill gaps, face products, correct misplaced items; check price labels match","Report spills, box damage and broken trolleys immediately","Greet customers, keep walkways clear, support tills at peaks and follow the duty manager"]},
+  {type:"pic",id:"s-r3",q:"The shelf tag shows £2.50 but the till scans £3.00. What should you do first?",
+   svg:`<svg viewBox="0 0 220 100" width="220" height="100" role="img" aria-label="Shelf tag versus till price">
+   <rect x="30" y="26" width="70" height="42" rx="5" fill="#F4F1EA" stroke="#CFC7B5"/><text x="65" y="44" font-size="9" text-anchor="middle" fill="#46536B">Shelf tag</text><text x="65" y="60" font-size="13" text-anchor="middle" fill="#16233A" font-weight="700">£2.50</text>
+   <rect x="120" y="26" width="70" height="42" rx="5" fill="#F9E9E5" stroke="#C2452F"/><text x="155" y="44" font-size="9" text-anchor="middle" fill="#46536B">Till scan</text><text x="155" y="60" font-size="13" text-anchor="middle" fill="#C2452F" font-weight="700">£3.00</text></svg>`,
+   o:["Tell the supervisor / price-check procedure before charging the customer","Charge £3.00 and say nothing","Change the label yourself without checking","Refuse to sell the item"],a:0,why:"Price discrepancies follow store procedure (price check, promo timing, label error); the customer should not be charged from a wrong tag."}],
+ warehouse:[
+  {type:"mcq",id:"s-w1",q:"An order picker finds fewer items than the location shows. The correct action is…",o:["Take whatever is there and move on","Report the discrepancy and follow the system adjustment before completing the order","Hide the shortfall in another bin","Ring the customer yourself"],a:1,why:"Inventory accuracy depends on reporting short picks; the system records the true stock position."},
+  {type:"written",id:"s-w2",q:"Explain how you would keep accuracy high when picking a full shift of orders.",model:"Location discipline, scan checks, quantity verification and clear exception handling.",points:["Check location code and product barcode before taking","Verify quantity against the pick sheet; scan at each step","Pack to the order, label correctly, stage by route; note shortages and damages"]},
+  {type:"pic",id:"s-w3",q:"The pallet label reads “fragile — stack on top”. Which marked carton should be checked against the packing list first?",
+   svg:`<svg viewBox="0 0 220 118" width="220" height="118" role="img" aria-label="Pallet with three cartons">
+   <rect x="66" y="72" width="88" height="26" rx="3" fill="#E9EDF3" stroke="#35466B"/><text x="110" y="89" font-size="9" text-anchor="middle" fill="#35466B">C · base cartons</text>
+   <rect x="82" y="42" width="56" height="28" rx="3" fill="#F4F1EA" stroke="#CFC7B5"/><text x="110" y="59" font-size="9" text-anchor="middle" fill="#46536B">B · middle</text>
+   <rect x="92" y="14" width="36" height="26" rx="3" fill="#F6ECD6" stroke="#9A7420"/><text x="110" y="31" font-size="9" text-anchor="middle" fill="#9A7420">A · top</text></svg>`,
+   o:["A · top carton marked fragile","B · middle carton","C · base cartons","Whichever is easiest to reach"],a:0,why:"The fragile top carton is checked first and kept on top; heavy items stay low on the pallet."}],
+ care:[
+  {type:"mcq",id:"s-c1",q:"A student support worker is asked to give medication. The safe rule is…",o:["Hand it over if the resident confirms the name","Only administer medication within training and authorisation; escalate to a qualified member of staff","Leave the tablets on the bedside table","Share the task with another student volunteer"],a:1,why:"Medication administration requires training, accountability and usually a qualified/authorised person."},
+  {type:"written",id:"s-c2",q:"Give an example of good communication with someone who is anxious or in pain.",model:"Calm presence, privacy, listening, simple choices and escalation.",points:["Calm tone, introductions, privacy and comfort","Listen to the concern; acknowledge feelings without arguing","Offer simple choices; report pain or change to the senior promptly"]},
+  {type:"pic",id:"s-c3",q:"A service user presses the call bell shown beside the bed. What is the first good-practice action?",
+   svg:`<svg viewBox="0 0 220 108" width="220" height="108" role="img" aria-label="Bedside call bell">
+   <rect x="40" y="58" width="120" height="26" rx="6" fill="#E4F1EF" stroke="#1F6F6B"/>
+   <rect x="150" y="34" width="26" height="26" rx="6" fill="#F9E9E5" stroke="#C2452F"/>
+   <text x="163" y="51" font-size="10" text-anchor="middle" fill="#C2452F" font-weight="700">Bell</text>
+   <line x1="150" y1="48" x2="128" y2="62" stroke="#C2452F" stroke-width="2"/></svg>`,
+   o:["Respond promptly, ask what they need and check safety","Wait until the end of your round","Answer through the closed door without entering","Pass the bell to another resident"],a:0,why:"Prompt response, a calm check and knowing when to call a senior are fundamental care habits."}],
+ cleaning:[
+  {type:"mcq",id:"s-cl1",q:"When diluting a concentrated disinfectant, you should…",o:["Mix a little of every cleaner together for strength","Follow the label ratio, add chemical to water where instructed, and label the diluted bottle","Use undiluted product on every surface","Pour chemicals into unmarked bottles"],a:1,why:"COSHH: dilution ratios, correct order, labelling and PPE prevent chemical injury and damage."},
+  {type:"written",id:"s-cl2",q:"List the order you would clean an empty office (desk, surfaces, bins, floor).",model:"Top-to-bottom, dry-to-wet, waste last with safe drying and reporting.",points:["Dust high surfaces first; clear and wipe the desk with correct product","Empty and reline bins; spot-clean marks; mop floors last from the far corner back","Report damage, missing stock and faults; leave floors dry and signage where needed"]},
+  {type:"pic",id:"s-cl3",q:"Which item on this cleaning trolley carries the COSHH label you must read before use?",
+   svg:`<svg viewBox="0 0 220 108" width="220" height="108" role="img" aria-label="Cleaning trolley items">
+   <rect x="42" y="48" width="46" height="34" rx="4" fill="#E9EDF3" stroke="#35466B"/><text x="65" y="68" font-size="9" text-anchor="middle" fill="#35466B">Mop</text>
+   <rect x="92" y="34" width="34" height="48" rx="5" fill="#F9E9E5" stroke="#C2452F"/><text x="109" y="55" font-size="8.5" text-anchor="middle" fill="#C2452F">C</text><text x="109" y="70" font-size="8.5" text-anchor="middle" fill="#C2452F">chemical</text>
+   <rect x="132" y="48" width="46" height="34" rx="4" fill="#F4F1EA" stroke="#CFC7B5"/><text x="155" y="68" font-size="9" text-anchor="middle" fill="#46536B">Cloths</text></svg>`,
+   o:["Mop (A)","Chemical bottle (C)","Cloths (B)","Trolley frame"],a:1,why:"The chemical bottle's label covers hazards, dilution, PPE and first-aid measures."}],
+ aerospace:[
+  {type:"mcq",id:"s-a1",q:"Which records normally travel with an aircraft part to support certification and safety?",o:["Traceability records: drawing reference, serial/lot number and material certificate","Only a printed price list","A marketing brochure","The supplier's staff lunch menu"],a:0,why:"Aircraft hardware requires full traceability from material to installation."},
+  {type:"written",id:"s-a2",q:"Name one engineering project or module and the technical methods you used.",model:"A specific project, methods/tools, outcome and learning.",points:["Project or module title and your role","Methods and tools (CAD, MATLAB, testing, analysis)","Measurable outcome and one thing you would improve"]},
+  {type:"pic",id:"s-a3",q:"On this wing-section sketch, which label marks the trailing-edge control surface (flap)?",
+   svg:`<svg viewBox="0 0 220 100" width="220" height="100" role="img" aria-label="Wing section labels">
+   <path d="M30 58 Q110 30 190 56 L184 68 Q110 46 36 68 Z" fill="#E9EDF3" stroke="#35466B"/>
+   <text x="52" y="40" font-size="9" fill="#35466B">A leading edge</text>
+   <text x="96" y="86" font-size="9" fill="#35466B">B spar / structure</text>
+   <text x="150" y="40" font-size="9" fill="#C2452F">C trailing-edge flap</text>
+   <line x1="160" y1="44" x2="172" y2="58" stroke="#C2452F" stroke-width="1.5"/></svg>`,
+   o:["A","B","C","None of them"],a:2,why:"The trailing-edge flap sits at the rear (trailing) edge and moves for lift control."}],
+ tech:[
+  {type:"mcq",id:"s-t1",q:"Which HTTP method is typically used to send a login form's credentials to the server?",o:["POST","GET","HEAD","TRACE"],a:0,why:"POST sends data in the request body; GET places parameters in the URL."},
+  {type:"written",id:"s-t2",q:"Describe one small piece of code or project you built and the problem it solved.",model:"What it does, tools, a fixed problem and where it is visible.",points:["Purpose and the user problem it solved","Languages/tools and main features","One bug you fixed; a link to GitHub, demo or screenshot"]},
+  {type:"pic",id:"s-t3",q:"In this code snippet, which line declares a variable holding a number?",
+   svg:`<svg viewBox="0 0 220 110" width="220" height="110" role="img" aria-label="Code snippet lines">
+   <rect x="30" y="16" width="160" height="78" rx="6" fill="#16233A"/>
+   <text x="42" y="36" font-size="10" fill="#C9D6EA">A  const name = "Priya";</text>
+   <text x="42" y="56" font-size="10" fill="#F6ECD6">B  let age = 21;</text>
+   <text x="42" y="76" font-size="10" fill="#C9D6EA">C  console.log(age);</text></svg>`,
+   o:["Line A","Line B","Line C","None of them"],a:1,why:"`let age = 21;` stores a numeric value; A holds text and C prints it."}],
+ finance:[
+  {type:"mcq",id:"s-f1",q:"A pivot table in spreadsheets is most often used to…",o:["Summarise and compare totals by category","Retouch photographs","Send emails automatically","Design posters"],a:0,why:"Pivot tables group, aggregate and compare large datasets quickly."},
+  {type:"written",id:"s-f2",q:"Describe one numeracy or accuracy task you have done (budget, spreadsheet, reconciliation or lab counts).",model:"Task, method, checks and result.",points:["What the task was and why accuracy mattered","Method used (formula, cross-check, count)","The result and how errors were prevented"]},
+  {type:"pic",id:"s-f3",q:"In this summary table, which cell holds total sales for the North region?",
+   svg:`<svg viewBox="0 0 220 104" width="220" height="104" role="img" aria-label="Summary table">
+   ${["Region","Q1","Q2","Total"].map((h,i)=>`<text x="${44+i*42}" y="30" font-size="9" text-anchor="middle" fill="#46536B" font-weight="700">${h}</text>`).join("")}
+   <rect x="30" y="38" width="160" height="24" fill="#F4F1EA" stroke="#E2DCCF"/><text x="44" y="54" font-size="9" text-anchor="middle" fill="#16233A">North</text><text x="86" y="54" font-size="9" text-anchor="middle" fill="#16233A">120</text><text x="128" y="54" font-size="9" text-anchor="middle" fill="#16233A">140</text><text x="170" y="54" font-size="9" text-anchor="middle" fill="#9A7420" font-weight="700">260</text>
+   <rect x="30" y="64" width="160" height="24" fill="#fff" stroke="#E2DCCF"/><text x="44" y="80" font-size="9" text-anchor="middle" fill="#16233A">South</text><text x="86" y="80" font-size="9" text-anchor="middle" fill="#16233A">95</text><text x="128" y="80" font-size="9" text-anchor="middle" fill="#16233A">110</text><text x="170" y="80" font-size="9" text-anchor="middle" fill="#16233A">205</text></svg>`,
+   o:["North Q1 = 120","North Q2 = 140","North Total = 260","South Total = 205"],a:2,why:"The Total column sums Q1 and Q2 for that region: 120 + 140 = 260."}],
+ creative:[
+  {type:"mcq",id:"s-cr1",q:"Which file format preserves layers and editability for a Photoshop project?",o:["PSD","JPG","PNG","GIF"],a:0,why:"PSD keeps layers and editable adjustments; flattened formats are for export."},
+  {type:"written",id:"s-cr2",q:"Walk through how you would approach a three-minute video about student life in Bristol.",model:"Brief, research, script, production, edit and feedback.",points:["Audience and core message; references and shot list","Script, voiceover plan and available equipment","Edit in order, add captions, test with feedback and export correctly"]},
+  {type:"pic",id:"s-cr3",q:"In this production workflow diagram, which stage comes immediately after principal shooting?",
+   svg:`<svg viewBox="0 0 220 96" width="220" height="96" role="img" aria-label="Production workflow">
+   ${["Script","Shoot","Edit","Grade/Publish"].map((s,i)=>{const x=14+i*52;return `<rect x="${x}" y="30" width="44" height="30" rx="6" fill="${s==="Edit"?"#E4F1EF":"#F4F1EA"}" stroke="${s==="Edit"?"#1F6F6B":"#CFC7B5"}"/><text x="${x+22}" y="48" font-size="8.5" text-anchor="middle" fill="#16233A">${s}</text>`}).join("")}
+   ${[0,1,2].map(i=>`<path d="M${58+i*52} 45 H${68+i*52}" stroke="#9A7420" stroke-width="1.5"/>`).join("")}</svg>`,
+   o:["Script / planning","Principal shooting","Edit / assembly","Colour grade and publish"],a:2,why:"Footage goes into the edit (assembly) before grading, sound mix and export."}],
+ public:[
+  {type:"mcq",id:"s-p1",q:"Handling applicant details in a university ambassador role, the data-protection habit is…",o:["Collect only what is needed, store securely and share only with authorised staff","Save everyone's phone numbers in a personal notebook","Post event attendee lists in a public group","Forward files to a personal email 'for convenience'"],a:0,why:"Data minimisation, secure storage and authorised access are the basics of UK data protection."},
+  {type:"written",id:"s-p2",q:"Describe a time you helped someone understand a process or information. What made your explanation clear?",model:"Audience-aware steps, checking understanding and respectful tone.",points:["Situation and who you helped","Steps or sources you used; simple language and headings","How you checked they understood and followed up"]},
+  {type:"pic",id:"s-p3",q:"On this student application form, which marked field should stay blank unless the applicant actually supplied the information (data minimisation)?",
+   svg:`<svg viewBox="0 0 220 112" width="220" height="112" role="img" aria-label="Form fields">
+   <rect x="42" y="14" width="136" height="22" rx="4" fill="#E4F1EF" stroke="#1F6F6B"/><text x="52" y="29" font-size="9" fill="#16233A">Name *</text>
+   <rect x="42" y="42" width="136" height="22" rx="4" fill="#E4F1EF" stroke="#1F6F6B"/><text x="52" y="57" font-size="9" fill="#16233A">Student ID *</text>
+   <rect x="42" y="70" width="136" height="22" rx="4" fill="#F9E9E5" stroke="#C2452F" stroke-dasharray="4 3"/><text x="52" y="85" font-size="9" fill="#C2452F">Extra personal notes (optional)</text></svg>`,
+   o:["Name *","Student ID *","Optional extra notes unless provided","None — every field must be filled"],a:2,why:"Optional data should not be invented or collected 'just in case'; required fields support the service."}]
+};
+function quizFor(sector){
+  const list=[];
+  Q_MCQ.forEach(q=>list.push(Object.assign({type:"mcq"},q)));
+  Q_PIC.forEach(q=>list.push(Object.assign({type:"pic"},q)));
+  Q_WRITTEN.forEach(q=>list.push(Object.assign({type:"written"},q)));
+  (Q_SEC[sector]||[]).forEach(q=>list.push(q));
+  return list;
+}
+
+let qz=null;
+function findJob(id){
+  const channels=CHANNELS.map(c=>({...c,id:"ch-"+c.title.replace(/\W+/g,"-").slice(0,40)}));
+  return channels.concat(liveJobs).concat(importedJobs).find(j=>j.id===id);
+}
+function skillItems(){
+  const job=qz.job, sec=job.sector||"tech";
+  const items=UNIVERSAL_SKILLS.map(s=>({...s,universal:true}));
+  (SKILL_BANK[sec]||[]).forEach(s=>items.push(s));
+  if(/ux|ui|design/i.test(job.title)) items.push({id:"figma",label:"Figma / UI design basics",suggest:SKILL_BANK.tech.find(s=>s.id==="figma").suggest});
+  if(/data|analyst/i.test(job.title)&&sec!=="finance") items.push({id:"data",label:"Data analysis basics",suggest:SKILL_BANK.finance.find(s=>s.id==="data").suggest});
+  return items;
+}
+async function loadDesc(job){
+  if(job.source!=="live"||!String(job.id).startsWith("gh-")) return;
+  const cache=load("bsj_desc_v1",{});
+  if(cache[job.id]){ applyMentions(cache[job.id]); return; }
+  const feed=BUILTIN_FEEDS.concat(userFeeds).find(f=>f.name===job.feed);
+  if(!feed||feed.kind!=="greenhouse") return;
+  try{
+    const id=job.id.replace("gh-","");
+    const r=await fetch("https://boards-api.greenhouse.io/v1/boards/"+encodeURIComponent(feed.key)+"/jobs/"+id+"?content=true");
+    const d=await r.json();
+    const txt=(d.content||"").replace(/<[^>]+>/g," ").toLowerCase();
+    cache[job.id]=txt; save("bsj_desc_v1",cache); applyMentions(txt);
+  }catch(e){}
+}
+function applyMentions(txt){
+  if(!qz) return;
+  skillItems().forEach(s=>{
+    if(s.kw&&s.kw.some(k=>txt.includes(k))) qz.mentions.add(s.id);
+  });
+  if($("#qz-body") && qz.step===2) renderStep2();
+}
+function openTest(job){
+  const qs=quizFor(job.sector||"tech");
+  qz={job,step:1,ans:{},skills:new Set(),qs,qa:{},mentions:new Set()};
+  $("#qz-title").textContent=job.title;
+  $("#qz-sub").textContent=job.company+" · "+job.location+(job.source==="live"?" · live advert":" · student channel");
+  $("#quiz-overlay").classList.add("open");
+  renderStep(); loadDesc(job);
+}
+function closeTest(){ $("#quiz-overlay").classList.remove("open"); qz=null; }
+function pillState(n){
+  document.querySelectorAll(".qz-step").forEach(el=>{
+    const s=Number(el.dataset.step);
+    el.classList.toggle("on",s===qz.step);
+    el.classList.toggle("done",s<qz.step);
+  });
+}
+function renderStep(){
+  pillState();
+  const body=$("#qz-body"), back=$("#qz-back"), next=$("#qz-next");
+  back.style.visibility = qz.step===1?"hidden":"visible";
+  next.style.display = qz.step===4?"none":"";
+  next.textContent = qz.step===3?"See my fit result":(qz.step===2?"Review skills match":"Next");
+  if(qz.step===1) renderStep1(body);
+  if(qz.step===2) renderStep2(body);
+  if(qz.step===3) renderStep3(body);
+  if(qz.step===4) renderResult(body,next);
+}
+function renderStep1(body){
+  body.innerHTML='<p class="qz-note">Step 1 of 3 — answer about your real situation. There are no wrong answers; this compares your profile to what this role type usually asks for.</p>'+
+    QZ_PROFILE.map(f=>'<fieldset class="qz-fieldset"><legend>'+f.legend+"</legend>"+
+    f.options.map(o=>'<label class="qz-opt"><input type="radio" name="'+f.key+'" value="'+o.v+'"'+(qz.ans[f.key]===o.v?" checked":"")+'><span>'+o.t+"</span></label>").join("")+
+    "</fieldset>").join("");
+}
+function collectStep1(){
+  let ok=true;
+  QZ_PROFILE.forEach(f=>{
+    const sel=document.querySelector('input[name="'+f.key+'"]:checked');
+    if(sel){ qz.ans[f.key]=sel.value; } else ok=false;
+  });
+  return ok;
+}
+function renderStep2(body){
+  const items=skillItems();
+  body.innerHTML='<p class="qz-note">Step 2 of 3 — tick skills, certificates or evidence you already have. Items tagged <span style="color:var(--teal);font-weight:700">mentioned in advert</span> appear in this live job description.</p>'+
+    items.map(s=>'<label class="qz-check"><input type="checkbox" data-skill="'+s.id+'"'+(qz.skills.has(s.id)?" checked":"")+'><span><b>'+s.label+"</b>"+
+    (qz.mentions.has(s.id)?'<span class="mention">mentioned in advert</span>':"")+"</span></label>").join("");
+  body.querySelectorAll("input[data-skill]").forEach(cb=>{
+    cb.addEventListener("change",()=>{ if(cb.checked) qz.skills.add(cb.dataset.skill); else qz.skills.delete(cb.dataset.skill); });
+  });
+}
+function renderStep3(body){
+  const qs=qz.qs;
+  const groups=[
+    {key:"mcq",title:"Objective questions — choose the best answer",cls:"mcq",label:"Objective"},
+    {key:"pic",title:"Diagram questions — read the picture and choose",cls:"pic",label:"Diagram"},
+    {key:"written",title:"Written questions — answer in your own words, then self-mark against the model",cls:"written",label:"Written"}
+  ];
+  let html='<p class="qz-note">Step 3 of 3 — '+qs.length+' exam questions for this role: objective knowledge, diagram reading and short written answers. Written answers are self-marked against a model key; this is practice preparation, not an employer test.</p>';
+  let n=0;
+  groups.forEach(g=>{
+    const items=qs.filter(q=>q.type===g.key);
+    if(!items.length) return;
+    html+='<div class="qz-group-h">'+g.title+'</div>';
+    items.forEach(q=>{
+      n++;
+      const a=qz.qa[q.id]||{};
+      html+='<div class="qz-q"><h4>'+n+'. '+esc(q.q)+'<span class="q-type-tag '+g.cls+'">'+g.label+'</span></h4>';
+      if(q.type==="pic") html+='<div class="qz-diagram">'+q.svg+'</div>';
+      if(q.type==="written"){
+        html+='<textarea class="qz-write" data-write="'+q.id+'" placeholder="Type your answer in your own words…">'+esc(a.v||"")+'</textarea>'+
+          '<details style="margin-top:8px"><summary style="cursor:pointer;font-size:12.5px;color:var(--teal);font-weight:700">Show model answer key and self-mark</summary>'+
+          '<div class="qz-model"><b>Model answer covers:</b><ul style="margin:6px 0 0 18px;padding:0">'+q.points.map(p=>'<li>'+esc(p)+'</li>').join("")+'</ul><div style="font-size:12.5px;margin-top:6px">'+esc(q.model)+'</div></div>'+
+          '<div class="qz-rating"><span class="rl">How well does your answer cover these points?</span>'+
+          [["0","Not yet covered"],["1","Partly covered"],["2","Well covered"]].map(r=>'<button type="button" data-rate="'+q.id+'" data-v="'+r[0]+'" class="'+(a.r===Number(r[0])?"sel":"")+'">'+r[1]+'</button>').join("")+
+          '</div></details>';
+      } else {
+        html+=q.o.map((o,j)=>'<label class="qz-opt"><input type="radio" name="'+q.id+'" value="'+j+'"'+(a.v===j?" checked":"")+'><span>'+esc(o)+"</span></label>").join("");
+      }
+      html+='</div>';
+    });
+  });
+  body.innerHTML=html;
+  body.querySelectorAll('input[type=radio][name]').forEach(r=>{
+    r.addEventListener("change",()=>{ qz.qa[r.name]={v:Number(r.value)}; });
+  });
+  body.querySelectorAll("textarea[data-write]").forEach(t=>{
+    t.addEventListener("input",()=>{ const cur=qz.qa[t.dataset.write]||{v:"",r:null}; cur.v=t.value; qz.qa[t.dataset.write]=cur; });
+  });
+  body.querySelectorAll("button[data-rate]").forEach(b=>{
+    b.addEventListener("click",()=>{
+      const id=b.dataset.rate, cur=qz.qa[id]||{v:"",r:null}; cur.r=Number(b.dataset.v); qz.qa[id]=cur;
+      body.querySelectorAll('button[data-rate="'+id+'"]').forEach(x=>x.classList.toggle("sel",x===b));
+    });
+  });
+}
+function collectStep3(){
+  let ok=true;
+  qz.qs.forEach(q=>{
+    const a=qz.qa[q.id];
+    if(q.type==="written"){ if(!a||!String(a.v||"").trim()||a.r===null||a.r===undefined) ok=false; }
+    else { if(!a||a.v===null||a.v===undefined) ok=false; }
+  });
+  return ok;
+}
+function cvScore(){
+  const a=qz.ans, t=qz.job.type||"entry";
+  const level=(LEVEL_SCORE[t]||LEVEL_SCORE.entry)[a.level]||8;
+  const rights=(RIGHTS_SCORE[t]||RIGHTS_SCORE.entry)[a.rights]||8;
+  const exp=(t==="experienced"?EXP_SENIOR:EXP_SCORE)[a.exp]||6;
+  const commute=COMMUTE_SCORE[a.commute]||10;
+  const avail=(AVAIL_SCORE[t]||AVAIL_SCORE.entry)[a.avail]||8;
+  return {total:Math.round(level+rights+exp+commute+avail),parts:{level,rights,exp,commute,avail}};
+}
+function skillScore(){
+  const items=skillItems();
+  const got=items.filter(s=>qz.skills.has(s.id)).length;
+  return {total:Math.round(got/items.length*100),got,totalItems:items.length};
+}
+function examScore(){
+  let max=0, earned=0, objCorrect=0, objTotal=0, writtenRated=0, writtenMax=0;
+  qz.qs.forEach(q=>{
+    const a=qz.qa[q.id]||{};
+    if(q.type==="written"){
+      max+=1; earned+=(a.r||0)/2; writtenMax+=1; if(a.r>0) writtenRated+=1;
+    } else {
+      max+=1; objTotal+=1; if(a.v===q.a){ earned+=1; objCorrect+=1; }
+    }
+  });
+  return {total:Math.round(max?earned/max*100:0),objCorrect,objTotal,writtenRated,writtenMax,count:qz.qs.length};
+}
+function band(total){
+  if(total>=75) return {cls:"good",title:"Strong fit — apply now",msg:"Your profile matches the usual expectations for this role type. Tailor the CV to the advert, check the closing date, and submit your application."};
+  if(total>=55) return {cls:"mid",title:"Promising — close these gaps first",msg:"You are close, but a few requirements are thin. Work through the suggestions below before applying, or try a similar internship or volunteer role first."};
+  return {cls:"low",title:"Build more foundation before this role",msg:"This role usually expects more current evidence than you have yet. Target part-time work, projects or volunteering now, then revisit this role type in the next application cycle."};
+}
+function requirementRows(cv,sk,ex){
+  const a=qz.ans, t=qz.job.type||"entry";
+  const eduNeed={grad:"Final-year degree or master's level",intern:"Enrolled student with relevant coursework",placement:"Degree course allowing a placement year",part:"Enrolled student within weekly hour limits",entry:"Degree with some project or work evidence",experienced:"Degree plus several years of experience"}[t];
+  const rows=[];
+  rows.push({ok:cv.parts.level>=15,label:"Study level: "+eduNeed});
+  rows.push({ok:cv.parts.rights>=15,label:a.rights==="sponsor"?"Work rights: sponsorship must be confirmed in the advert":a.rights==="student"?"Work rights: Student visa hours accepted for this role type":"Work rights: status acceptable on paper"});
+  rows.push({ok:cv.parts.exp>=15,label:"Relevant experience evidence"});
+  rows.push({ok:sk.total>=60,label:"Core skills and certificates listed"});
+  rows.push({ok:ex.total>=60,label:"Domain understanding (objective, diagram and written exam)"});
+  rows.push({ok:(cv.parts.commute+cv.parts.avail)>=22,label:"Location and availability match"});
+  return rows;
+}
+function suggestionCards(cv,sk,ex){
+  const cards=[];
+  skillItems().forEach(s=>{
+    if(!qz.skills.has(s.id)&&s.suggest) cards.push({title:s.suggest.t,detail:s.suggest.d,tag:s.universal?"Preparation item":"Missing skill: "+s.label});
+  });
+  if(cv.parts.level<15) cards.push({title:"Build a current study/project record",detail:"List modules, projects and deadlines on your CV; add one GitHub or portfolio entry before applying.",tag:"Study evidence"});
+  if(cv.parts.exp<15) cards.push({title:"Gain one short relevant experience item",detail:"A vacation internship, volunteering role, society committee post or assessed project all count; ask your careers service about current opportunities.",tag:"Experience gap"});
+  if(qz.ans.rights==="sponsor"||qz.ans.rights==="unsure") cards.push({title:"Check sponsorship before you apply",detail:"Read the advert's visa section: a Student visa usually cannot fill a permanent full-time role; Graduate route or Skilled Worker sponsorship changes this. Ask the employer directly if unclear.",tag:"Work rights"});
+  cards.push({title:"Research the employer and tailor the CV",detail:"Open the full advert, mirror its keywords in your CV, and note two facts about the company's work in your cover note.",tag:"Application polish"});
+  return cards.slice(0,7);
+}
+function renderResult(body){
+  const cv=cvScore(), sk=skillScore(), ex=examScore();
+  const total=Math.round(cv.total*0.3+sk.total*0.4+ex.total*0.3);
+  const b=band(total);
+  const rows=requirementRows(cv,sk,ex);
+  const cards=suggestionCards(cv,sk,ex);
+  const qs=qz.qs;
+  const C=2*Math.PI*52;
+  body.innerHTML=
+   '<div class="gauge"><svg width="124" height="124" viewBox="0 0 124 124" aria-label="Fit score '+total+' out of 100">'+
+   '<circle cx="62" cy="62" r="52" fill="none" stroke="#E7E1D4" stroke-width="10"/>'+
+   '<circle cx="62" cy="62" r="52" fill="none" stroke="#1F6F6B" stroke-width="10" stroke-linecap="round" stroke-dasharray="'+C.toFixed(1)+'" stroke-dashoffset="'+(C*(1-total/100)).toFixed(1)+'" transform="rotate(-90 62 62)"/>'+
+   '<text x="62" y="60" text-anchor="middle" font-size="28" font-weight="700" fill="#16233A" font-family="Bricolage Grotesque, sans-serif">'+total+"</text>"+
+   '<text x="62" y="82" text-anchor="middle" font-size="12" fill="#6E7889">fit score / 100</text></svg></div>'+
+   '<div class="fit-band '+b.cls+'">'+b.title+"<br>"+b.msg+"</div>"+
+   '<div class="qz-bars">'+
+     bar("CV & profile screening",cv.total)+bar("Skills & certificates",sk.total)+bar("Objective, diagram & written exam",ex.total)+
+   "</div>"+
+   "<h4 style='font-size:14.5px;margin:14px 0 6px'>Requirements check</h4><ul class='req-list'>"+
+   rows.map(r=>'<li class="'+(r.ok?"yes":"no")+'">'+(r.ok?"✓":"✗")+" "+esc(r.label)+"</li>").join("")+"</ul>"+
+   "<h4 style='font-size:14.5px;margin:14px 0 6px'>What to improve next</h4>"+
+   cards.map(c=>'<div class="sug-card"><b>'+esc(c.tag)+" — "+esc(c.title)+"</b><p>"+esc(c.detail)+"</p></div>").join("")+
+   "<details class='qz-note' style='margin-top:12px'><summary style='cursor:pointer;font-weight:600'>Review your "+ex.count+" exam answers ("+ex.objCorrect+"/"+ex.objTotal+" objective & diagram correct · "+ex.writtenRated+"/"+ex.writtenMax+" written self-marked covered)</summary>"+
+   qs.map((q,i)=>{
+     const a=qz.qa[q.id]||{};
+     let verdict="";
+     if(q.type==="written"){
+       const lbl=["Not yet covered","Partly covered","Well covered"][a.r||0];
+       verdict='<span style="color:var(--gold)">Self-marked: '+lbl+'</span> — <span style="color:var(--ink-soft)">Key points: '+q.points.map(esc).join(" · ")+"</span>";
+     } else if(a.v===q.a){
+       verdict='<span style="color:var(--green)">Correct</span> — <span style="color:var(--ink-soft)">'+esc(q.why)+"</span>";
+     } else {
+       verdict='<span style="color:var(--red-deep)">Correct answer: '+esc(q.o[q.a])+"</span> — <span style='color:var(--ink-soft)'>"+esc(q.why)+"</span>";
+     }
+     const mine=q.type==="written" ? '<div class="qz-review-w">Your answer: '+esc(a.v||"(no answer recorded)")+"</div>" : "";
+     const tag={mcq:"Objective",pic:"Diagram",written:"Written"}[q.type];
+     return '<div style="padding:6px 0;border-bottom:1px solid var(--line)"><b>Q'+(i+1)+" · "+tag+'.</b> '+esc(q.q)+mine+"<br>"+verdict+"</div>";
+   }).join("")+"</details>"+
+   '<p class="qz-note">Automated check based on common expectations for this role type. The full employer advert is the source of truth — always read it, confirm sponsorship rules, and check the closing date.</p>'+
+   '<div class="qz-actions">'+
+     '<a class="btn btn-red btn-sm" href="'+esc(qz.job.url)+'" target="_blank" rel="noopener">Open full advert</a>'+
+     '<button class="btn btn-ghost btn-sm" id="qz-copy">Copy my improvement plan</button>'+
+   "</div>";
+  const copy=document.getElementById("qz-copy");
+  if(copy) copy.addEventListener("click",()=>{
+    const lines=["FIT PLAN — "+qz.job.title+" ("+qz.job.company+")","Fit score: "+total+"/100 — "+b.title,"",
+      "Requirements:".concat(rows.map(r=>"\n"+(r.ok?"[OK] ":"[Gap] ")+r.label).join("")),
+      "\nImprovements:",cards.map(c=>"\n• "+c.title+": "+c.detail).join("")];
+    const txt=lines.join("\n");
+    if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(txt).then(()=>{copy.textContent="Copied"; setTimeout(()=>copy.textContent="Copy my improvement plan",1600);}); }
+    else{ const ta=document.createElement("textarea"); ta.value=txt; document.body.appendChild(ta); ta.select(); document.execCommand("copy"); ta.remove(); copy.textContent="Copied"; setTimeout(()=>copy.textContent="Copy my improvement plan",1600); }
+  });
+}
+function bar(label,val){
+  return '<div class="qz-bar"><div class="lbl"><span>'+label+'</span><span>'+val+"%</span></div>"+
+  '<div class="track"><div class="fill" style="width:'+val+'%"></div></div></div>';
+}
+function bindQuiz(){
+  document.getElementById("qz-close").addEventListener("click",closeTest);
+  document.getElementById("quiz-overlay").addEventListener("click",e=>{ if(e.target.id==="quiz-overlay") closeTest(); });
+  document.addEventListener("keydown",e=>{ if(e.key==="Escape"&&qz) closeTest(); });
+  document.getElementById("qz-back").addEventListener("click",()=>{ if(qz.step>1){ qz.step--; renderStep(); } });
+  document.getElementById("qz-next").addEventListener("click",()=>{
+    if(qz.step===1 && !collectStep1()){ alert("Please answer every question in the CV screening step."); return; }
+    if(qz.step===3 && !collectStep3()){ alert("Complete every exam question before your result: choose each objective and diagram answer, write each answer and tap a self-mark rating for the written questions."); return; }
+    qz.step++; renderStep();
+  });
+  document.body.addEventListener("click",e=>{
+    const btn=e.target.closest(".test-open");
+    if(!btn) return;
+    const job=findJob(btn.dataset.id);
+    if(job) openTest(job);
+  });
+}
+function doHomeSearch(){
+  state.q=$("#home-search-input").value.trim();
+  $("#job-search").value=state.q;
+  location.hash="#jobs";
+  renderJobs();
+}
+
+/* ---------- init ---------- */
+function init(){
+  const sel=$("#job-sector");
+  SECTORS.forEach(s=>{ const o=document.createElement("option"); o.value=s.id; o.textContent=s.name; sel.appendChild(o); });
+  bind();
+  bindQuiz();
+  $("#sched-url").value=schedUrl||"";
+  renderStats(); renderSectorTiles(); renderEmployers(); renderSyncStatus(); renderSchedStatus(); renderSavedLabel(); renderJobs(); renderHomeLatest();
+  route();
+  const stale = !lastSync || (Date.now()-new Date(lastSync).getTime()) > 6*3600*1000;
+  if(stale) runSync(true);
+}
+document.addEventListener("DOMContentLoaded", init);
+})();
+</script>
+</body>
+</html>
